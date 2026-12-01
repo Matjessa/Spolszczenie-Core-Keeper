@@ -239,6 +239,7 @@ Changelog Entries/MoldwebArmorDroppingChangeDesc	Text	 [new]	Moldweb armor: Now 
 Changelog Entries/PS5VibrationNoStoppingDesc	Text	 [new]	Fixed controller vibration not always stopping.		Ein Problem wurde behoben, wodurch die Controller-Vibration nicht immer stoppte.
 Changelog Entries/PuzzleCheeseProofingDesc	Text	 [new]	Updated puzzle scenes to prevent bypassing them with Pressure Plates.		
 Changelog Entries/activateAllContentArgumentDesc	Text		Added an “-activateallcontent” argument for dedicated server to automatically activate all available content bundles. If you include this argument in your startup script, you do not have to activate new content bundles individually when the game receives an update. See ARGUMENTS.txt for more information.	Dodano argument “-activateallcontent” dla dedykowanych serwerów, aby automatycznie aktywować wszystkie dostępne pakiety zawartości. Jeśli dodasz ten argument do skryptu startowego, nie będziesz musiał aktywować nowych pakietów zawartości pojedynczo po aktualizacji gry. Więcej informacji znajdziesz w pliku ARGUMENTS.txt.	NO TRANSLATION NEEDED
+Changelog Entries/addComponentsToEntitiesPreConversionDesc	Text	 [new]	Added an event, ECSManager.BeforeInitialEntityConversion, which can be used in IMod.EarlyInit or IMod.Init to add components to entities before conversion.		Ein Event, ECSManager.BeforeInitialEntityConversion, wurde hinzugefügt, das in IMod.EarlyInit oder IMod.Init verwendet werden kann, um Entitäten vor der Konvertierung Komponenten hinzuzufügen.
 Changelog Entries/addCopyWorldSeedButtonDesc	Text	 [new]	It is now possible to copy a world's seed with a single click in the world settings screen.		
 Changelog Entries/addCycleLoadoutKeybindDesc	Text	 [new]	Added a key bind to cycle through loadouts.		
 Changelog Entries/addMissingDirtBiomeTracksDesc	Text		"Added two new tracks in the Dirt biome: ""Mysteries Uncovered"" and ""Light From Above""."	"Dodano dwa nowe utwory w biomie ziemi: ""Mysteries Uncovered"" i ""Light From Above""."	2 neue Musiktitel für das Schmutz-Biom wurden hinzugefügt: „Mysteries Uncovered“ und „Light From Above“.
@@ -303,17 +304,23 @@ Changelog Entries/biomeSampleRaceConditionDesc	Text		Fixed a race condition that
 Changelog Entries/biomeSpecificTerrariumsPaintableDesc	Text	 [new]	Biome-specific terrariums and aquariums are now paintable.		
 Changelog Entries/blackStoneLanternGlowDesc	Text	 [new]	Fixed an issue where the Stone Lantern wouldn't emit any glow if painted with a Black Paint Brush.		Ein Problem wurde behoben, wodurch die Steinlaterne kein Licht ausstrahlte, wenn sie mit einem schwarzen Pinsel bemalt wurde.
 Changelog Entries/blockedSortButtonPixelsDesc	Text	 [new]	Fixed an issue where part of the inventory sort button was not clickable while in Creative mode.		Ein Problem wurde behoben, wodurch die Sortieren-Schaltfläche für das Inventar im Kreativmodus nicht angeklickt werden konnte.
+Changelog Entries/blueHoleInfoDesc	Text	 [new]	The Blue Hole scene can be added to worlds created before the 1.3.1 update through a new Content Bundle, which can be found in the world's settings screen.		
 Changelog Entries/bossCrystalsCanBeDeletedDesc	Text		The Glurch Eye, Ghorm's Horn and Stolen Crystal Heart items can now be incinerated. 	Przedmioty Oko Glurcha, Róg Ghorma i Skradzione kryształowe serce można teraz usuwać lub spalać.	Die Gegenstände Glurchs Auge, Ghorms Horn und Gestohlenes Kristallherz können jetzt gelöscht oder verbrannt werden.
 Changelog Entries/bossLootDropMissingOnLeaveDesc	Text	 [new]	Fixed an issue where bosses sometimes failed to drop their loot if the player died or left the area during the boss' death animation.		
 Changelog Entries/bossSummonCooldownDesc	Text	 [new]	Significantly reduced the resummon cooldown for all Titan bosses.		
 Changelog Entries/bridgesHiddenUnderWallsDesc	Text	 [new]	Fixed a bug where bridges would sometimes be invisible after wall blocks placed on top of them were broken.		
+Changelog Entries/bruteVulnerabilityKnockbackDesc	Text	 [new]	Fixed Shrooman Brutes regaining their armor early when knocked back by slime pets or other attacks.		Ein Fehler wurde behoben, durch den Pilzbold-Schläger ihre Rüstung vorzeitig zurückerhielten, wenn sie von Schleim-Haustieren oder anderen Angriffen zurückgestoßen wurden.
 Changelog Entries/burnConditionChangeDesc	Text		Burn debuffs no longer always refresh on new applications, but only when they have more total damage than the current remaining burn debuff.	Debuffy oparzenia nie odświeżają się już zawsze przy ponownym zastosowaniu, ale tylko wtedy, gdy ich łączne obrażenia są większe niż aktualny pozostały debuff oparzenia.	Brand-Debuffs werden nicht länger bei jeder neuen Anwendung aufgefrischt, sondern nur dann, wenn sie einen höheren Gesamtschaden haben als der aktuell laufende Brand-Debuff.
+Changelog Entries/cSharpSegfaultLinuxDesc	Text	 [new]	Fixed an issue where C# exceptions could crash the game with a segfault instead of being handled gracefully.		Ein Fehler wurde behoben, durch den C#-Ausnahmen das Spiel mit einem Segfault zum Absturz bringen konnten, anstatt ordnungsgemäß abgefangen zu werden.
+Changelog Entries/cachedParticleSystemTransformDesc	Text	 [new]	Particle system transform handles are now cached.		
 Changelog Entries/canSleepInBedAgainDesc	Text	 [new]	Fixed an issue that caused Beds to kick players out after one frame.		Ein Problem wurde behoben, wodurch Betten Spieler nach einem Frame ausstießen.
 Changelog Entries/cancelJoinGameCausesNullrefDesc	Text		Pressing Cancel on the Join Game screen immediately after starting to join no longer causes future join attempts to timeout.	Naciśnięcie przycisku Anuluj na ekranie Dołącz do gry natychmiast po rozpoczęciu dołączania nie powoduje już przekroczenia limitu czasu przyszłych prób dołączenia.	NO TRANSLATION NEEDED
 Changelog Entries/casualKeepsInventoryDesc	Text	 [new]	Keeps inventory after death;		
 Changelog Entries/casualLargerParryWindowDesc	Text	 [new]	Has larger parry windows;		
 Changelog Entries/casualReducedHungerDrainDesc	Text	 [new]	Has a reduced hunger drain;		
 Changelog Entries/casualShorterPotionCooldownsDesc	Text	 [new]	Has shorter healing and mana potion cooldowns.		
+Changelog Entries/cattleMatureCropsOnlyDesc	Text	 [new]	Cattle now wait until crops are fully grown before eating them.		Nutztiere warten jetzt, bis Feldfrüchte vollständig ausgewachsen sind, bevor sie sie fressen.
+Changelog Entries/caughtCritterExistingStacksDesc	Text	 [new]	Critters caught with a Bug Net now join existing stacks before filling empty hotbar slots.		Mit einem Käfernetz gefangene Wesen werden jetzt zuerst vorhandenen Stapeln hinzugefügt, bevor sie freie Hotbar-Slots belegen.
 Changelog Entries/cavelingGardenerAttacksDesc	Text		Resolved an issue where the Caveling Gardener’s attack pattern did not behave as intended.	Naprawiono błąd, który powodował, że sposób ataku jaskiniowego ogrodnika nie działał zgodnie z zamierzeniami.	Ein Problem wurde behoben, wodurch das Angriffsmuster des Grottling-Gärtners nicht wie vorgesehen abläuft.
 Changelog Entries/cavelingGardenerChaseDistanceDesc	Text		Caveling Gardeners now pursue targets at a range that allows them to use their melee attack effectively.	Jaskiniowi ogrodnicy ścigają teraz cele w zasięgu, który pozwala im skutecznie stosować ataki wręcz.	NO TRANSLATION NEEDED
 Changelog Entries/ccBackgroundRuneDesc	Text	 [new]	Fixed a where some visual effects would not play in the final boss' second phase.		
@@ -323,6 +330,7 @@ Changelog Entries/chestAndActionBarClickingBetweenSlotsFixDesc	Text	 [new]	Fixed
 Changelog Entries/chestGlowDesc	Text	 [new]	Chests with emissive textures now glow in the dark.		
 Changelog Entries/chineseFoldingScreensRotateAgainDesc	Text	 [new]	Folding Screens can now correctly be rotated.		
 Changelog Entries/cicadaBossMaterializerDesc	Text		The Nimruza Figurine can no longer be placed in the Materializer.	Figurka Nimruzy nie może być już umieszczona w materializatorze.	Die Nimruza-Figur kann nicht länger in den Materialisator platziert werden.
+Changelog Entries/cicadaOreWallCleanupDesc	Text	 [new]	Floracadas no longer leave indestructible floating ore behind when emerging beside ore walls.		Florakaden hinterlassen jetzt kein unzerstörbares schwebendes Erz mehr, wenn sie neben Erzwänden auftauchen.
 Changelog Entries/ck11210	Text		CK 1.1.2.10 — Hotfix	CK 1.1.2.10 — Poprawka	
 Changelog Entries/ck1124	Text		CK 1.1.2.x - Post-update stability patch	CK 1.1.2.x — Poprawka stabilności po aktualizacji	NO TRANSLATION NEEDED
 Changelog Entries/ck1125	Text		CK 1.1.2.5 - Engine update patch	CK 1.1.2.5 — Poprawka aktualizacji silnika	CK 1.1.2.5 – Engine-Update-Patch
@@ -346,30 +354,54 @@ Changelog Entries/ck1214	Text		1.2.1.4 - Stability Patch	1.2.1.4 – poprawka st
 Changelog Entries/ck1215	Text		1.2.1.5 - Hotfix	1.2.1.5 – poprawka	1.2.1.5 – Hotfix
 Changelog Entries/ck1300	Text		1.3 Major Update - Riders of the Underground	1.3 Duża aktualizacja – Riders of the Underground	
 Changelog Entries/ck1301	Text		1.3.0.1 - Stability Patch	1.3.0.1 – poprawka stabilności	
+Changelog Entries/ck1302	Text	 [new]	CK 1.3.0.2 - Hotfix		
+Changelog Entries/ck1303	Text	 [new]	1.3.0.3 - Stability Patch		1.3.0.3 – Stabilitätspatch
+Changelog Entries/ck1304	Text	 [new]	1.3.0.4 - Hotfix		1.3.0.4 – Hotfix
+Changelog Entries/ck1305	Text	 [new]	1.3.0.5 - Stability Patch		1.3.0.5 – Stabilitätspatch
+Changelog Entries/ck1306	Text	 [new]	CK 1.3.0.6 - Hotfix		
+Changelog Entries/ck1310	Text	 [new]	1.3.1.0 - Minor Update		
 Changelog Entries/clarifiedBuffVsAttackPetDesc	Text		Made the difference between buffing and attacking pet types clearer through their tooltips.		
+Changelog Entries/classicWorldContentMenuDesc	Text	 [new]	"Fixed an issue where worlds created before 1.0 would not be displayed as ""Classic"" worlds in the world selection menu."		Ein Fehler wurde behoben, durch den Welten, die vor Version 1.0 erstellt wurden, im Weltenauswahlmenü nicht als „Klassisch“ angezeigt wurden.
 Changelog Entries/clientAnimationTriggersPerfDesc	Text		Clients now receive and process animation triggers from the server in a worker thread job instead of on the main thread.	Klienci otrzymują i przetwarzają teraz wyzwalacze animacji z serwera w zadaniu wątku roboczego zamiast w wątku głównym.	NO TRANSLATION NEEDED
 Changelog Entries/closeMapGamepadOffhandDesc	Text		Closing the map using the “back” button on a gamepad no longer triggers offhand item effects.	Zamknięcie mapy za pomocą przycisku “Wstecz” na gamepadzie nie wyzwala już efektów przedmiotów dodatkowych.	NO TRANSLATION NEEDED
 Changelog Entries/combatSkillChangeByAttackSpeedDesc	Text	 [new]	Melee, Ranged, and Magic skill gains now scale with attack speed.		
 Changelog Entries/combatSkillsBalancedDesc	Text	 [new]	Reduced the total experience required for maxing the Melee, Ranged, and Magic skill trees. Adjusted the experience curves so skill points are earned faster at early levels.		
 Changelog Entries/consoleSahabarConsoleCrashDesc	Text	 [new]	Fixed a crash caused by interacting with S.A.H.A.B.A.R.'s summoning console.		Ein Absturzproblem wurde behoben, das durch die Interaktion mit der S.A.H.A.B.A.R.-Beschwörungskonsole auftrat.
+Changelog Entries/continuousAttackDelayDesc	Text	 [new]	Fixed some traps and other continuous damage sources having a short delay before doing their first damage tick.		Eine kurze Verzögerung bis zum ersten Tick Schaden, die bei manchen Fallen und anderen Quellen kontinuierlichen Schadens auftrat, wurde behoben.
+Changelog Entries/continuouslyAttackingDrillsDesc	Text	 [new]	Fixed an issue where drills would cause damage on the first game tick after receiving power. This broke some circuitry builds that rely on drills for item sorting.		
+Changelog Entries/controllerMapMarkerShakeDesc	Text	 [new]	Map markers no longer make the controller cursor shake when hovered over.		Der Controller-Cursor zittert nicht mehr, wenn er über Kartenmarkierungen bewegt wird.
 Changelog Entries/converterReflectionLoadTimeDesc	Text		Improved how the game finds converters, reducing the game’s load time.	Poprawiono sposób wyszukiwania konwerterów przez grę, skracając czas jej ładowania.	NO TRANSLATION NEEDED
+Changelog Entries/coreAnimatorFixDesc	Text	 [new]	Fixed an issue where The Core could freeze up if left in view for a long time.		
 Changelog Entries/coreBossDeathEffectsOffsetDesc	Text		Moving during the Core Commander's death animation no longer causes some particle effects to appear in the wrong location.	Poruszanie się podczas animacji śmierci Core Commandera nie powoduje już wyświetlania niektórych efektów cząsteczkowych w niewłaściwym miejscu.	NO TRANSLATION NEEDED
 Changelog Entries/corruptedKoreanFontDesc	Text		Fixed an issue that caused texts in Korean to be garbled.	Naprawiono problem, który powodował zniekształcenie tekstów w języku koreańskim.	
+Changelog Entries/cowAndDodoEatingSoundsDesc	Text	 [new]	Moolins and Dodos now correctly play sound effects when eating.		Muhlinen und Dodos spielen beim Fressen jetzt korrekt Soundeffekte ab.
 Changelog Entries/craftingAuthoringRefactorDesc	Text	 [new]	CraftingAuthoring now uses a ModdedObjectID string when ObjectID is set to ObjectID.None, which will be converted to an ObjectID during runtime. Modders may use this change to add modded items to workbenches and similar items.		
 Changelog Entries/craftingParchmentMouseExploitDesc	Text		It is no longer possible to avoid paying the full crafting cost for parchment recipes by holding some required items in the mouse slot when the crafting animation finishes.	Nie można już uniknąć ponoszenia pełnych kosztów wytworzenia receptur pergaminowych poprzez trzymanie niektórych wymaganych przedmiotów w slocie myszy po zakończeniu animacji wytwarzania.	Es ist nicht länger möglich, die gesamten Fertigungskosten für Pergamentrezepte zu umgehen, wenn man einige benötigte Gegenstände im Maus-Slot hält, während die Fertigungsanimation endet.
 Changelog Entries/creativeBiomeTitlesDesc	Text	 [new]	Biome titles are no longer shown while in Creative mode.		Im Kreativmodus werden nicht länger die Titel von Biomen angezeigt.
+Changelog Entries/creativeFlamethrowerPauseDesc	Text	 [new]	Flame Turret firing effects now stop when Creative worlds are paused.		Die Schusseffekte des Flammen-Geschützturms halten jetzt an, wenn Kreativwelten pausiert werden.
+Changelog Entries/creativePortalPauseDesc	Text	 [new]	Portals no longer continue charging while a Creative world is paused.		Portale laden sich nicht mehr weiter auf, während eine Welt im Kreativmodus pausiert ist.
 Changelog Entries/critterTransformDesc	Text	 [new]	Critters no longer clip through walls behind them.		
 Changelog Entries/crystalMerchantItemMissingDesc	Text	 [new]	Fixed a bug where the Nuclear Battery would sometimes not drop after defeating an Ancient Battle Arena.		Ein Fehler wurde behoben, wodurch der Sieg in einer antiken Kampfarena manchmal keine Nuklear-Batterie gewährte.
 Changelog Entries/crystalMeteorMissingSpriteDesc	Text		Boulders in the Crystal Meteor scene are no longer invisible.	Głazy w scenie Crystal Meteor nie są już niewidoczne.	Erzblöcke in der Szene Kristallmeteor sind nicht länger unsichtbar.
 Changelog Entries/crystalSnailsCantDestroyDrillsDesc	Text		Crystal Snails no longer destroy drills when moving.	Kryształowe ślimaki nie niszczą już wierteł podczas ruchu.	Kristallschnecken zerstören nicht länger Bohrer, wenn sie sich bewegen.
 Changelog Entries/cursorPivotInconsistenciesDesc	Text	 [new]	Fixed several situations where the visual cursor would not be perfectly aligned with where clicks were registered.		
+Changelog Entries/customFilteringUIPickingDesc	Text	 [new]	Filter picking now uses the active filtering building, allowing mods to use custom filtering interfaces without patching the built-in UI.		
 Changelog Entries/customizableMapMarkersDesc	Text	 [new]	Made several improvements to map markers placed by players:		
 Changelog Entries/cutsceneTheCoreLookupDesc	Text		Fixed a lag spike when connecting to a world using a new character.	Naprawiono skok opóźnienia podczas łączenia się ze światem przy użyciu nowej postaci.	NO TRANSLATION NEEDED
+Changelog Entries/daveTheDiverNewArmorSetDesc	Text	 [new]	Introduced a new armor set, consisting of:		
+Changelog Entries/daveTheDiverNewDecorationsDesc	Text	 [new]	Introduced 5 new decorations:		
+Changelog Entries/daveTheDiverNewMerchantDesc	Text	 [new]	Introduced a new merchant: Cobra - Sells collaboration-exclusive items.		
+Changelog Entries/daveTheDiverNewMerchantIdolDesc	Text	 [new]	Introduced the Oxygen Bundle - Summons Cobra when placed in a habitable room. Found in the Blue Hole scene.		
+Changelog Entries/daveTheDiverNewPetsDesc	Text	 [new]	Introduced 2 new pets:		
+Changelog Entries/daveTheDiverNewSceneDesc	Text	 [new]	Introduced a new scene themed around Dave the Diver: The Blue Hole - Found in the Sunken Sea biome.		
+Changelog Entries/daveTheDiverNewSnacksDesc	Text	 [new]	Introduced 2 new snacks:		
+Changelog Entries/daveTheDiverNewWeaponDesc	Text	 [new]	Introduced a new weapon: Harpoon Gun - Found in the Blue Hole scene.		
 Changelog Entries/deathMarkerColorDesc	Text	 [new]	Player death markers on the map now have the same color as the marker for the player who perished there.		Die Todesmarkierung eines Spielers auf der Karte hat jetzt dieselbe Farbe wie die Markierung des Spielers, der an der Stelle gestorben ist.
 Changelog Entries/deathMarkerIncorrectNameDesc	Text	 [new]	Fixed an issue that caused the wrong player name to be displayed on grave map markers.		Ein Problem wurde behoben, wodurch der falsche Spielername auf Kartenmarkierungen für Gräber angezeigt wurde.
 Changelog Entries/decreasedVariousTransportationCostsDesc	Text	 [new]	Reduced the crafting costs for boats, go-karts, Portals and the Railway Forge.		
 Changelog Entries/dedicatedServerSteamInitCrashDesc	Text		Dedicated servers will no longer have a hard crash if Steam fails to initialize. Servers will instead close gracefully with an appropriate log message.	Serwery dedykowane nie będą już ulegać awarii, jeśli Steam nie zainicjuje się. Serwery będą zamiast tego zamykane w sposób kontrolowany z odpowiednim komunikatem w dzienniku.	NO TRANSLATION NEEDED
 Changelog Entries/delayCircuitRefreshFixDesc	Text		Resolved a bug where Delay Circuits failed to update if they were powered by an Electricity Stick and lost their secondary signal of 2 from another source.	Naprawiono błąd, w wyniku którego obwody opóźniające nie aktualizowały się, jeśli były zasilane przez pręt elektryczny i utraciły swój dodatkowy sygnał 2 z innego źródła.	Ein Fehler wurde behoben, wodurch Verzögerungsschaltungen sich nicht aktualisierten, wenn sie von einem Elektrischen Stab mit Elektrizität versorgt wurden, und ihr sekundäres Signal (mit Stärke 2) von einer anderen Energiequelle verloren.
+Changelog Entries/destroyedMagicMirrorMenuDesc	Text	 [new]	The character customization menu now closes when the Magic Mirror being used is destroyed.		Das Charakteranpassungsmenü wird jetzt geschlossen, wenn der verwendete Magische Spiegel zerstört wird.
 Changelog Entries/destructibleWildernessDebrisDesc	Text		Flower Vessel destructibles in Azeos’ Wilderness now correctly leave flower debris on the ground when destroyed.	Naczynia kwiatowe w Dziczy Azeosa teraz prawidłowo pozostawiają na ziemi resztki kwiatów po zniszczeniu.	NO TRANSLATION NEEDED
 Changelog Entries/detectSDLoadErrorDesc	Text	 [new]	Added a feature to detect more startup issues which may be caused by mods. The game will now try to restart without mods if possible.		Eine Funktion wurde hinzugefügt, um mehr Startprobleme zu erkennen, die von Mods hervorgerufen werden könnten. Wenn möglich, versucht das Spiel jetzt, ohne Mods neu zu starten.
 Changelog Entries/dirtWaterFishingInCrystalDesc	Text		Fishing in normal water in the Shimmering Frontier or Passage biomes no longer causes the player to get stuck when trying to pull up their catch.	Łowienie ryb w normalnej wodzie w biomach Błyszcząca Granica lub Biom przejścia nie powoduje już utknięcia gracza podczas próby wyciągnięcia połowu.	NO TRANSLATION NEEDED
@@ -387,9 +419,11 @@ Changelog Entries/dungeonRoomsOutsideRadiusDesc	Text	 [new]	Fixed an issue where
 Changelog Entries/electricalObjectsNowTryToSendEveryTickDesc	Text		Electrical structures are now attempted to be sent to the client every server tick, reducing visual inconsistencies when powering on or off.	Struktury elektryczne są teraz wysyłane do klienta przy każdym takcie serwera, co zmniejsza niespójności wizualne podczas włączania lub wyłączania zasilania.	Elektrische Strukturen sollten jetzt mit jedem Server-Tick an den Client gesendet werden. Damit reduzieren sich optische Fehler, die sie fälschlicherweise als ein- oder ausgeschaltet darstellen.
 Changelog Entries/electricalUiImprovementsDesc	Text		The Electrical UI now features a blinking lightning icon and an improved tooltip.	Interfejs elektryczności zawiera teraz migającą ikonę błyskawicy i poprawiony opis.	Die Elektrik-UI hat jetzt ein blinkendes Blitzsymbol und einen verbesserten Tooltipp.
 Changelog Entries/electricitySourcesNoLongerFlickerElectricityDesc	Text		Fixed a long-standing issue where toggling/destroying electricity sources could cause one tick of zero electricity in connected components, even if connected to a second active source.	Naprawiono długotrwały problem, w wyniku którego przełączanie/niszczenie źródeł energii elektrycznej mogło powodować jeden takt zerowego zużycia energii w podłączonych komponentach, nawet jeśli były one podłączone do drugiego aktywnego źródła.	Ein seit Langem bestehendes Problem wurde behoben, wodurch die Umschaltung/Zerstörung von Elektrizitätsquellen zu einem Tick mit null Elektrizität in verbundenen Komponenten führen konnte, auch wenn diese mit einer zweiten aktiven Quelle verbunden waren.
+Changelog Entries/emptyLabelChecksDesc	Text	 [new]	The game now skips checking if chest labels should be cleared if they are already empty.		
 Changelog Entries/epicAchievementsStopWorkingDesc	Text		Achievements no longer stop working after playing for more than one hour.	Osiągnięcia nie przestają działać po ponad godzinie gry.	Erfolge hören nicht länger auf zu funktionieren, wenn man über eine Stunde spielt.
 Changelog Entries/epicUnleashedCCTrophyDesc	Text	 [new]	Reduced the rarity of the Unleashed Core Commander Figurine from Legendary to Epic, meaning the item can now be deleted if desired.		Die Seltenheit der Entfesselter-Kernkommandant-Figur wurde von Legendär auf Episch herabgestuft. Der Gegenstand kann jetzt auf Wunsch gelöscht werden.
 Changelog Entries/excavDestructiblePlacementDesc	Text	 [new]	The Metal Industrial Box and the Reinforced Industrial Box no longer erroneously render in front of Wall Light Bulbs.		
+Changelog Entries/excavSceneFixDesc	Text	 [new]	Fixed incorrectly placed tiles in one of the puzzle scenes in the Breaker's Reach biome.		Inkorrekt platzierte Fliesen in einer der Rätselszenen im Brecherweite-Biom wurden behoben.
 Changelog Entries/excavationPuzzleGauntletFixDesc	Text	 [new]	Updated a Breaker's Reach puzzle scene to prevent a soft lock. This fix will only be applied to worlds where this scene was not generated prior to the fix.		Eine Rätselszene der Brecherweite wurde aktualisiert, um einem Softlock vorzubeugen. Dies gilt nur für Welten, in denen diese Szene nicht vor dieser Fehlerbehebung generiert wurde.
 Changelog Entries/excavationPuzzleLeadFixDesc	Text	 [new]	Updated a Breaker's Reach puzzle scene pedestal to contain a Shrooman Brute Figurine instead of a non-figurine item. This fix will only be applied to worlds where this scene was not generated prior to the fix.		Ein Rätselszenensockel der Brecherweite wurde aktualisiert; er enthält jetzt eine Pilzbold-Schläger-Figur statt eines Gegenstands, der keine Figur ist. Dies gilt nur für Welten, in denen diese Szene nicht vor dieser Fehlerbehebung generiert wurde.
 Changelog Entries/explosiveWallPoisonEffectDesc	Text		Poison Berry Walls' explosions should now correctly apply the poison effect.	Eksplozje ścian z trującymi jagodami powinny teraz prawidłowo wywoływać efekt zatrucia.	NO TRANSLATION NEEDED
@@ -436,9 +470,11 @@ Changelog Entries/fixGalaxiteTurretDestroyDelayDesc	Text	 [new]	Fixed an issue t
 Changelog Entries/fixGiantCicadaBossNeverHealingDesc	Text	 [new]	Fixed an issue where Nimruza never healed up despite players being far away.		Ein Problem wurde behoben, wodurch sich Nimruza nicht heilte, auch wenn Spieler weit entfernt waren.
 Changelog Entries/fixGodModeCreativeModeDesc	Text	 [new]	Fixed an issue in Creative worlds where God Mode could not be toggled on.		Ein Problem wurde behoben, wodurch der Gott-Modus in Kreativwelten nicht eingeschaltet werden konnte.
 Changelog Entries/fixGoldenBombPepperDifferentColorDesc	Text	 [new]	Fixed an issue that caused the Golden Bomb Pepper to look like they have a face when fully grown.		
+Changelog Entries/fixGraphicalObjectOverloadDesc	Text	 [new]	Fixed graphical object data block overloads not pooling the correct graphical object.		Ein Fehler wurde behoben, durch den Overloads von Datenblöcken für grafische Objekte nicht das richtige grafische Objekt aus dem Pool bezogen.
 Changelog Entries/fixGroundSlimeOnGlassBridgeDesc	Text	 [new]	Fixed an issue that caused a black square to appear around Ground Slime when it was placed on Glass Bridges.		
 Changelog Entries/fixHealOtherEntitiesDesc	Text	 [new]	Fixed entities that heal nearby allies sometimes failing to heal all valid targets within range.		Ein Problem wurde behoben, wodurch Entitäten, die Verbündete heilen, manchmal nicht alle zulässigen Ziele innerhalb ihrer Reichweite heilten.
 Changelog Entries/fixHoldToCraftIssueWithLockedSlotsDesc	Text	 [new]	Fixed an issue where it was possible to hold to craft items from boss statues before they were unlocked.		Ein Problem wurde behoben, wodurch es möglich war, eine Taste / einen Knopf gedrückt zu halten, um Gegenstände von Boss-Statuen zu fertigen, bevor sie freigeschaltet wurden.
+Changelog Entries/fixHoverSlotErrorSpamDesc	Text	 [new]	Fixed an issue where adding required materials beyond the cap resulted in excessive error log spam, which lagged the game.		Ein Fehler wurde behoben, durch den das Hinzufügen benötigter Materialien über das Limit hinaus zu übermäßig vielen Einträgen im Fehlerprotokoll führte und das Spiel dadurch ins Stocken geriet.
 Changelog Entries/fixImmuneTakingRadiationDamageDesc	Text	 [new]	Fixed an issue where some enemies could be damaged with radiation while they should be immune.		
 Changelog Entries/fixInvisibleCrystalMeteorsDesc	Text	 [new]	Boulders in the Crystal Meteor scene are no longer invisible. For real this time!		Erzblöcke in der Kristallmeteor-Szene sind nicht länger unsichtbar. Dieses Mal aber wirklich!
 Changelog Entries/fixInvisibleExcavationPedestalDesc	Text	 [new]	Fixed an issue that caused the Industrial Pedestal to become invisible sometimes.		
@@ -448,16 +484,21 @@ Changelog Entries/fixLocksRemainingAfterDeathDesc	Text	 [new]	Fixed an issue whe
 Changelog Entries/fixManaNotShareCooldownDesc	Text	 [new]	Mana Potions now have a separate cooldown and no longer share one with other consumables.		
 Changelog Entries/fixMinigunSoundFadeoutDesc	Text	 [new]	Switching away from the warmed-up Scrap Minigun now correctly fades out its sound.		
 Changelog Entries/fixMinigunSoundFollowDesc	Text	 [new]	Fixed an issue that caused the Scrap Minigun's sound to remain static instead of following the player.		
+Changelog Entries/fixMinionAttackSpeedTalentDesc	Text	 [new]	The Heartbound horde talent from the Summoning skill tree now correctly shows the bonus gained from the player's max health.		Das Talent Herzgebundene Horde aus dem Beschwörungs-Fertigkeitenbaum zeigt jetzt korrekt den Bonus an, der durch die max. Gesundheit des Spielers gewährt wird.
+Changelog Entries/fixMinionsBlockingDiggingDesc	Text	 [new]	Fixed an issue where summoned minions could prevent players from digging with a shovel.		Ein Fehler wurde behoben, durch den beschworene Unterlinge Spieler daran hindern konnten, mit einer Schaufel zu graben.
 Changelog Entries/fixMinionsPetsTeleportNearEnemiesDesc	Text	 [new]	Fixed minions and pets being teleported back to the player when near Cocoons.		Ein Problem mit Unterlingen und Haustieren wurde behoben, die in der Nähe von Kokons zurück zum Spieler teleportiert wurden.
 Changelog Entries/fixMissingShortcutWindowToggleDesc	Text	 [new]	Fixed an issue where the key binding to toggle the shortcut window was not shown.		
+Changelog Entries/fixMissingUrschleimSegmentsDesc	Text	 [new]	Fixed an issue where Urschleim could appear with missing body segments.		Ein Fehler wurde behoben, durch den Urschleim mit fehlenden Körpersegmenten erscheinen konnte.
 Changelog Entries/fixNavigationIssueWithSignDesc	Text	 [new]	Fixed an issue where it was not possible to navigate to a Sign's text field with a gamepad.		Ein Problem wurde behoben, wodurch es unmöglich war, mit einem Controller zum Textfeld eines Schildes zu navigieren.
 Changelog Entries/fixNetworkTooltipUpdateDesc	Text	 [new]	Fixed several cases where the wrong tooltip would show up when hovering over the network status buttons in the pause menu.		Mehrere Probleme wurden behoben, wodurch im Pausenmenü der falsche Tooltipp als Schwebetext für die Netzwerkstatus-Schaltflächen angezeigt wurde.
+Changelog Entries/fixNimruzaCicadasWanderingToCoreDesc	Text	 [new]	Fixed an issue where cicadas spawned by Nimruza, Queen of the Burrowed Sands, could wander toward the Core.		Ein Problem wurde behoben, wodurch Zikaden, die von Nimruza, Königin der Verborgenen Sande, gespawnt wurden, zum Kern wandern konnten.
 Changelog Entries/fixOverlayUnderlaySpritesInvisibleDesc	Text	 [new]	Fixed an issue that could cause the cages of caged cattle to slightly change color when placed on the hotbar.		
 Changelog Entries/fixPasteIssueInTextBoxesDesc	Text	 [new]	Pasting long texts in input boxes will now paste the part that fits instead of nothing.		Beim Einfügen langer Texte in Eingabefelder wird jetzt der Teil eingefügt, der hineinpasst, statt gar nichts.
 Changelog Entries/fixPetsAutoremovedWhenDroppedDesc	Text	 [new]	Newly hatched pets that have been dropped on the ground are no longer deleted when the world is reloaded.		NO TRANSLATION NEEDED
 Changelog Entries/fixPlacingThingsOnWallsElectricalDoorDesc	Text	 [new]	It is no longer possible to place things on the walls that an Electrical Door or Electrical Drop Gate are connected to.		
 Changelog Entries/fixPlacingThroughWallsDesc	Text	 [new]	It is no longer possible to place things directly through walls.		
 Changelog Entries/fixReflectionFromUndergroundAndProximityDesc	Text	 [new]	Fixed an issue where Lowered Electricity Generator, Enemy Proximity Sensor and Explorer Proximity Sensor would reflect onto adjacent Glass Floor tiles.		
+Changelog Entries/fixRevealExploredAreasDesc	Text	 [new]	Fixed the revealExploredAreas console command so it works again in PC builds.		Der Konsolenbefehl revealExploredAreas wurde korrigiert und funktioniert in PC-Builds wieder.
 Changelog Entries/fixSaveRollbackCopiedWorldsDesc	Text	 [new]	Fixed an issue where copying a world from one server or host to another might lead to characters having their inventory and other character data reverted when joining the world.		
 Changelog Entries/fixShortcutsWindowToggleNotVisibleDesc	Text	 [new]	Fixed an issue where the key binding to toggle the shortcut window was not shown.		Ein Problem wurde behoben, wodurch die Tastenbindung für das Umschalten des Tastenkürzel-/Schnelltaste-Fensters nicht angezeigt wurde.
 Changelog Entries/fixSirenLampBaseNotBePaintableDesc	Text	 [new]	Fixed an issue that caused the Siren Lamp's base to become paintable.		
@@ -467,33 +508,54 @@ Changelog Entries/fixSpawningRemovingIndestructibleTilesDesc	Text	 [new]	Enemies
 Changelog Entries/fixTextAndTranslations1205Desc	Text	 [new]	Improved texts and fixed some localization issues.		Texte wurden verbessert und einige Lokalisierungsprobleme wurden behoben.
 Changelog Entries/fixTitansBreathInfiniteAttackDesc	Text	 [new]	Fixed an exploit where the Titan Breath could be fired infinitely without consuming mana by holding both attack buttons simultaneously.		Ein Exploit wurde behoben, wodurch der Titanen-Atem endlos eingesetzt werden konnte, ohne Mana zu verbrauchen, indem man beide Eingaben für Angriffe gleichzeitig drückte.
 Changelog Entries/fixTooManyNymphsSpawnedDesc	Text	 [new]	Fixed an issue where Nimruza spawned too many Cicada Nymphs.		Ein Problem wurde behoben, wodurch Nimruza zu viele Zikadennymphen spawnte.
+Changelog Entries/fixTrailDamageDesc	Text	 [new]	Fixed secondary attacks from Rune Song, Crystal Shard Club, and Void Club dealing less damage than intended.		Ein Fehler wurde behoben, durch den Sekundärangriffe von Runenlied, Kristallsplitter-Keule und Nihil-Keule weniger Schaden als vorgesehen verursachten.
 Changelog Entries/fixUndergroundGeneratorsBelowBridgesDesc	Text	 [new]	Lowered Electricity Generators will no longer end up below bridge tiles.		
+Changelog Entries/fixVisualModGlitchDesc	Text	 [new]	Fixed an issue where an entity using ObjectID.None caused the player's character to hold that entity's representative graphical object in-game even when nothing was selected in the hotbar.		Ein Fehler wurde behoben, durch den eine Entität mit ObjectID.None dazu führte, dass der Charakter des Spielers im Spiel das dieser Entität zugeordnete grafische Objekt hielt, selbst wenn in der Hotbar nichts ausgewählt war.
 Changelog Entries/fixWallBulbFacingUpwardLightDesc	Text	 [new]	Wall Light Bulbs now emit light properly when oriented upward.		
+Changelog Entries/fixedAudioMixerGroupRoutingDesc	Text	 [new]	Fixed an issue where some instruments and UI sounds weren't mapped to their correct mixer groups.		Ein Fehler wurde behoben, durch den einige Instrumente und UI-Sounds nicht den richtigen Mixer-Gruppen zugeordnet waren.
+Changelog Entries/fixedBombScarabArmorDropAmountsDesc	Text	 [new]	Bomb Scarabs now drop only one piece of armor at a time.		Bombenskarabäen lassen jetzt jeweils nur noch ein Rüstungsteil fallen.
+Changelog Entries/fixedCharacterSleepVisualsDesc	Text	 [new]	Fixed an issue where characters could remain visually asleep after leaving a world while sleeping or switching characters.		Ein Fehler wurde behoben, durch den Charaktere weiterhin schlafend dargestellt werden konnten, wenn man eine Welt im Schlaf verließ oder den Charakter wechselte.
+Changelog Entries/fixedCharacterStatsScrollDesc	Text	 [new]	The character stats window no longer scrolls while browsing your inventory.		Das Fenster mit den Charakterwerten scrollt nicht mehr, während man das Inventar durchsucht.
 Changelog Entries/fixedCharactersNotAppearingCorrectlyDesc	Text	 [new]	Fixed several issues that caused some characters to not appear correctly in the game in various languages.		
+Changelog Entries/fixedColossalAmoebaDuplicateDeathEffectsDesc	Text	 [new]	Colossal Amoebas no longer play duplicate destruction effects when defeated.		Kolossale Amöben spielen beim Besiegen nicht mehr doppelte Zerstörungseffekte ab.
+Changelog Entries/fixedCoreCommanderMusicRestartingDesc	Text	 [new]	Fixed the music repeatedly restarting during the Core Commander fight.		Die Musik startet während des Kampfes gegen den Kernkommandanten nicht mehr wiederholt neu.
 Changelog Entries/fixedDesertGuardianPantsArmorFishingLootDesc	Text	 [new]	Fixed an issue that caused the Desert Guardian Pants to not be included in the Desert of Beginnings fishing loot.		Ein Problem wurde behoben, wodurch das Wüstenwächter-Beinzeug nicht in der Angel-Ausbeute in der Wüste der Anfänge enthalten war.
+Changelog Entries/fixedFloatyMoldGroundCleanupDesc	Text	 [new]	Fixed an issue where ground placed over a naturally spawned decoration in the Mold sub-biome could no longer be shoveled.		Ein Fehler wurde behoben, durch den Boden, der über einer natürlich erzeugten Dekoration im Schimmel-Unterbiom platziert wurde, nicht mehr mit einer Schaufel entfernt werden konnte.
 Changelog Entries/fixedGodModeDesertChestsDesc	Text	 [new]	Fixed god mode in Creative worlds not being able to destroy the Locked Desert Prince Chest, Locked Desert Queen Chest, Locked Desert King Chest, and some other objects.		
 Changelog Entries/fixedHoldToOpenSeasonalItemsDesc	Text	 [new]	Holding the use button to open seasonal items (such as Winter Presents or Red Envelopes) in quick succession now works correctly once again.		Saisonale Gegenstände (wie winterliche Geschenke oder rote Umschläge) können jetzt wieder in schneller Folge geöffnet werden, wenn man die Eingabe für Verwenden gedrückt hält.
 Changelog Entries/fixedInventorySortFullStackDesc	Text	 [new]	Fixed inconsistent sorting results when inventory contains a full stack.		
+Changelog Entries/fixedMapMarkerRightClickCloseDesc	Text	 [new]	Right-clicking the same map marker preset twice now closes the customization menu.		Ein zweiter Rechtsklick auf dieselbe Kartenmarkierungsvoreinstellung schließt jetzt das Anpassungsmenü.
+Changelog Entries/fixedMetalDestructiblesMapVisibilityDesc	Text	 [new]	Metal Industrial Boxes and Reinforced Industrial Boxes are now visible on the map and minimap.		Metallische Industrieboxen und Verstärkte Industrieboxen sind jetzt auf der Karte und der Minimap sichtbar.
 Changelog Entries/fixedMissingHungryCattleTextDesc	Text	 [new]	Fixed an issue that caused some UI text to not be shown correctly when specific cattle were hungry.		
+Changelog Entries/fixedMountHonkMapInputDesc	Text	 [new]	Mounts and Go-Karts no longer honk while the player interacts with the map.		Reittiere und Go-Karts hupen nicht mehr, während der Spieler mit der Karte interagiert.
 Changelog Entries/fixedPortalOutlineFlickerDesc	Text	 [new]	Fixed the interaction outline flickering when standing inside a Portal, which could prevent it from being used.		
 Changelog Entries/fixedQuillRifleProjectileLifetimeDesc	Text	 [new]	Adjusted the Quill Rifle's projectiles' lifetime.		Die Lebensdauer der Projektile aus dem Kielgewehr wurde angepasst.
 Changelog Entries/fixedRangedCursorFlickerDesc	Text	 [new]	Fixed the mouse cursor briefly flashing its default look when switching from an area-of-effect weapon to a ranged weapon.		
+Changelog Entries/fixedSledgeOreBoulderFeedbackDesc	Text	 [new]	Sledge Hammers now show the correct feedback when they cannot mine an ore boulder.		Hämmer geben jetzt die korrekte Rückmeldung, wenn sie einen Erzblock nicht abbauen können.
 Changelog Entries/fixedTeleportPlacementCursorSnapDesc	Text	 [new]	Fixed the placement cursor sometimes sliding in from off-screen after teleporting instead of appearing at the correct position immediately.		
 Changelog Entries/fixedTextandTranslations1300Desc	Text	 [new]	Fixed a few texts and translations throughout the game.		
+Changelog Entries/fixedVeilCruxPedestalOverlapDesc	Text	 [new]	Fixed an issue where overlapping rooms in the Chamber of the Veil Crux could prevent a pedestal from appearing.		Ein Problem wurde behoben, wodurch sich überlappende Räume in der Kammer des Schleierkreuzes das Erscheinen eines Sockels verhindern konnten.
 Changelog Entries/flamethrowerTurretAttackWithoutPlayerDesc	Text	 [new]	Fixed an issue where flamethrower turrets would fail to damage nearby enemies when the player was too far away.		
 Changelog Entries/fontsWithExtraPixelDesc	Text	 [new]	Removed extra unintended pixels from some font characters, such as @ in the Latin font.		
 Changelog Entries/forceSleepFixDesc	Text	 [new]	Fixed an issue where players could still move while being forced to sleep.		Ein Problem wurde behoben, wodurch sich Spieler noch bewegen konnten, während sie zum Schlafen gezwungen wurden.
 Changelog Entries/fourNewAchievementsDesc	Text	 [new]	Added 4 new achievements.		4 neue Erfolge wurden hinzugefügt.
+Changelog Entries/freeWeekendReenterWorldDesc	Text	 [new]	Fixed an issue that would prevent Steam Free Weekend players from entering a world.		
 Changelog Entries/friendlyExplosionDamageDecreasedDesc	Text	 [new]	Reduced damage and knockback from friendly explosions (weapons and grenades) for players, while remaining unchanged for opposing PvP teams.		Schaden und Rückstoß von Explosionen befreundeter Spieler wurden reduziert (Waffen und Granaten). Für gegnerische PvP-Teams bleiben sie unverändert.
 Changelog Entries/gainManaOnCritTalantChangeDescDesc	Text	 [new]	The Mana channeling talent now gives flat Mana instead of a percentage.		Das Talent Mana-Kanalisierung spendet jetzt statt eines Prozentsatzes eine pauschale Menge an Mana.
 Changelog Entries/gamepadHintsInMapUIDesc	Text	 [new]	Adjusted the spacing of gamepad hints in the map UI to prevent overlapping.		
+Changelog Entries/gamepadRepairMouseGraphicStuckDesc	Text	 [new]	Fixed the repair and reinforce cursor icons remaining active after closing the Salvage and Repair Station's interface with a controller.		Ein Fehler wurde behoben, durch den die Cursor-Symbole für Reparieren und Verstärken aktiv blieben, nachdem die Oberfläche der Abwrack- & Reparatur-Station mit einem Controller geschlossen wurde.
 Changelog Entries/gardeningSkillBalanceDesc	Text	 [new]	Fewer plants need to be harvested to earn Gardening skill points early on.		
+Changelog Entries/ghostComponentCapIncreaseDesc	Text	 [new]	Increased the ghost component cap from 256 to 512.		Das Limit für Ghost-Komponenten wurde von 256 auf 512 erhöht.
 Changelog Entries/godModeDurabilityDesc	Text	 [new]	Items no longer lose durability while the player is in God mode in a Creative world.		
+Changelog Entries/godModeExplosiveWallRemovalDesc	Text	 [new]	Fixed an issue where removing explosive walls in Creative worlds while god mode is enabled caused them to detonate and set off nearby explosive walls.		Ein Problem bei aktiviertem Gott-Modus in Kreativwelten wurde behoben, wodurch das Entfernen von explosiven Wänden dazu führen konnte, dass sie explodieren und andere explosive Wände in der Nähe auslösen.
 Changelog Entries/gokartHandlingTweaksDesc	Text	 [new]	Increased turning and reduced inertia across all go-karts.		
+Changelog Entries/grapplingHookEquipmentSwapCrashDesc	Text	 [new]	Fixed a crash that would happen when switching off-hand items or equipment loadouts while using a Hookshot or a Gilded Hookshot.		Ein Absturzproblem wurde behoben, das auftrat, wenn Zweithand-Gegenstände oder Ausrüstungskombinationen während der Verwendung eines Enterhakens oder Vergoldeten Enterhakens gewechselt wurden.
 Changelog Entries/gravestoneMarkerOverWaypointDesc	Text	 [new]	Gravestone markers now visually appear over Waypoints and Portals on the map.		NO TRANSLATION NEEDED
 Changelog Entries/gravestonesDontBlockWaypointsDesc	Text	 [new]	Gravestone markers can no longer prevent you from teleporting to a Waypoint or Portal.		NO TRANSLATION NEEDED
+Changelog Entries/hideMapButtonHintsDesc	Text	 [new]	Inaccurate button hints are no longer displayed in the map marker customization menu when using a controller.		Bei Verwendung eines Controllers werden im Anpassungsmenü für Kartenmarkierungen keine falschen Tastenhinweise mehr angezeigt.
 Changelog Entries/hideVersionTextDesc	Text	 [new]	The version number in the top right corner is now correctly only shown while the Settings menu is open.		Die Versionsnummer in der oberen rechten Ecke wird jetzt korrekt angezeigt, während das Einstellungsmenü geöffnet ist.
 Changelog Entries/highlightSelectedItemInInventoryDesc	Text	 [new]	Added the ability to see the currently selected slot when the inventory is open, even if the slot isn't part of the hotbar.		
+Changelog Entries/hiveFigurineMaterializerDesc	Text	 [new]	Hive Larva Figurines and Big Hive Larva Figurines now spawn the correct larva variants in the Materializer.		Nestlarven-Figuren und Große-Nestlarven-Figuren erzeugen im Materialisator jetzt die richtigen Larvenvarianten.
 Changelog Entries/hoeWiresUnderBeltsFixDesc	Text	 [new]	Using a hoe on Wires beneath Conveyor Belts now correctly removes the Conveyor Belt before removing the Wires.		Mit der Benutzung einer Hacke auf Kabeln unterhalb von Förderbändern wird jetzt richtigerweise erst das Förderband statt der Kabel entfernt.
 Changelog Entries/hologramPodShowEverythingInCreativeModeDesc	Text	 [new]	The Ancient Hologram Pod now includes all its craftable items in Creative worlds.		
 Changelog Entries/hologramPodTitlesDesc	Text	 [new]	Improved clarity of the titles in the Ancient Hologram Pod.		
@@ -501,9 +563,11 @@ Changelog Entries/hydraBossInitialAnimationNotPlayingDesc	Text	 [new]	Fixed an i
 Changelog Entries/hydraSummonItemsInHologramPodDesc	Text	 [new]	After a hydra boss has been killed in a world, their scanner and summoning item will now become available in the Ancient Hologram Pod.		Nach dem Töten eines Hydra-Bosses in einer Welt, werden sein Scanner und Beschwörungsgegenstand jetzt im Antiken Hologramm-Projektor verfügbar sein.
 Changelog Entries/impersonatorSyndromeAchievementFixDesc	Text	 [new]	The Impersonator Syndrome Achievement can now correctly be achieved.		Der Erfolg „Nachahmer-Syndrom“ kann jetzt korrekterweise erhalten werden.
 Changelog Entries/improveReadabilityShortcutsWindowDesc	Text	 [new]	Improve the readability in the Shortcuts window		
+Changelog Entries/improvedCartographyTableProtocolDesc	Text	 [new]	Improved how the Cartography Table shares map information. While you have the table open, you should now always get the server's most up-to-date map information, including information shared by other players who interact with the table at the same time.		
 Changelog Entries/improvedCombatTextDisplayDesc	Text	 [new]	Fixed an issue where identical combat text from multiple sources in the same frame would only display once.		
 Changelog Entries/improvedNamesTextsTranslations1210Desc	Text	 [new]	Improved the names and descriptions of certain items, to better follow conventions and improve clarity.		
 Changelog Entries/improvedTrophySummoningItemDescDesc	Text	 [new]	Improved the descriptions for all Figurines and some boss summoning items.		
+Changelog Entries/increaseDropRateOfVoidTrophiesDesc	Text	 [new]	Increased the figurine drop chance for Void Caveling, Void Caveling Shaman, and Void Caveling Brute.		Die Chance, dass Nihil-Grottlinge, Nihil-Grottling-Schamanen und Nihil-Grottling-Schläger eine Figur fallen lassen, wurde erhöht.
 Changelog Entries/increaseMagicBarrierStatDesc	Text	 [new]	Increased Magic Barrier scaling on gear, it should now be roughly twice as strong at full upgrade level.		
 Changelog Entries/increaseNatureCicadaHealthDesc	Text	 [new]	Increased the health of the Floracada.		Die Gesundheit der Florakade wurde erhöht.
 Changelog Entries/increasedControllerVibrationDesc	Text	 [new]	Increased the maximum vibration intensity on controller.		Die maximale Vibrationsintensität für Controller wurde erhöht.
@@ -511,14 +575,21 @@ Changelog Entries/increasedDropChanceForNinjaArmorDesc	Text	 [new]	Increased the
 Changelog Entries/increasedGearDropChanceDesc	Text	 [new]	Increased the gear drop rates for the following bosses:		
 Changelog Entries/increasedMechanicalPartsSoldByMerchantDesc	Text	 [new]	Increased amount of Mechanical Parts sold by the Cloaked Merchant.		Die Menge an mechanischen Teilen, die der verhüllte Händler verkauft, wurde erhöht.
 Changelog Entries/increasedTinOreDesc	Text	 [new]	Increased the amount of Tin Ore found in the Clay Caves biome.		
+Changelog Entries/introControllerButtonPromptDesc	Text	 [new]	Fixed an issue where the prompt to skip the intro displayed an Xbox button icon when using a PlayStation controller.		Ein Problem wurde behoben, wodurch die Tastenaufforderung zum Überspringen des Intros eine Xbox-Taste anzeigte, obwohl ein PlayStation-Controller genutzt wurde.
 Changelog Entries/introduceCasualCharacterTypeDesc	Text	 [new]	Introduced a new Casual character type that:		
 Changelog Entries/ironWorkbenchWoodPlankCostDesc	Text	 [new]	Iron Workbench now costs Planks instead of Wood.		Die Eisen-Werkbank kostet jetzt Bretter statt Holz.
 Changelog Entries/itemCollectorTeleportEffectsDesc	Text	 [new]	The Item Collector no longer plays the second teleportation effect if the item was not dropped due to electricity being interrupted.		Der Gegenstandssammler spielt nicht länger den zweiten Teleportationseffekt ab, wenn der Gegenstand nicht aufgrund unterbrochener Elektrizität ausgeworfen wurde.
+Changelog Entries/keyboardMapBindingsDesc	Text	 [new]	Keyboard bindings now work for panning the map.		Tastaturbelegungen funktionieren jetzt auch beim Verschieben der Karte.
 Changelog Entries/labelingChestsDesc	Text	 [new]	Added the ability to label chests.		
 Changelog Entries/lagSpikeBossOffscreenDesc	Text	 [new]	Fixed lag spikes that would sometimes happen when bosses temporarily went off-screen.		NO TRANSLATION NEEDED
+Changelog Entries/largeObjectPlacementAnimationDesc	Text	 [new]	Fixed the placement animation not playing for the Paradise Tree and some other large objects.		Ein Fehler wurde behoben, durch den beim Platzieren des Paradiesbaums und einiger anderer großer Objekte keine Platzierungsanimation abgespielt wurde.
 Changelog Entries/largePotionPouchInsteadOfSmallFromSolariteChestDesc	Text	 [new]	Locked Solarite Chests now have a chance of dropping a Large Potion Pouch instead of a Potion Pouch.		
 Changelog Entries/largeQuarryTimberRotatesCorrectlyDesc	Text	 [new]	The Large Quarry Timber's position when placed on the ground now correctly matches its visual placement indicator, and the item now shows a rotated sprite when facing upwards.		
+Changelog Entries/largeVesselShadowCleanupDesc	Text	 [new]	Fixed Large Desert Flower Vessels and Large Oasis Flower Vessels leaving their shadows behind when destroyed.		Ein Fehler wurde behoben, durch den Große Wüstenblüten-Gefäße und Große Oasisblüten-Gefäße nach ihrer Zerstörung Schatten zurückließen.
+Changelog Entries/larvaTargetDynamoDesc	Text	 [new]	Big Larva enemies target Kinematic Dynamos again.		Große Larven nehmen wieder Kinematische Dynamos ins Visier.
 Changelog Entries/lessIntrusiveLocalizationWarningsDesc	Text	 [new]	Warnings about missing localizations in the TextDataBlock editor are now less intrusive and more descriptive.		
+Changelog Entries/linuxPlayfabHangDesc	Text	 [new]	Fixed the game freezing when trying to quit after exiting a world.		Ein Fehler wurde behoben, durch den das Spiel beim Beenden einfrieren konnte, nachdem man eine Welt verlassen hatte.
+Changelog Entries/loadoutHealthBarScalingDesc	Text	 [new]	Fixed an issue where the health bar briefly dropped when switching to an equipment loadout with higher maximum health.		Ein Problem wurde behoben, wodurch es beim Wechsel zu einer Ausrüstungskombination, die zu einer höheren maximalen Gesundheit führt, so ausgesehen hat, als ob sich der Gesundheitsbalken des Charakters verringert hätte.
 Changelog Entries/lockedChestsFlickerFixDesc	Text	 [new]	Locked Chests no longer flicker for a second after being opened.		
 Changelog Entries/longDistanceAmbientAudioCuesDesc	Text	 [new]	Added long distance ambient audio that triggers randomly for the following bosses:		
 Changelog Entries/madeElectricalDoorPaintableDesc	Text	 [new]	The Electrical Door is now paintable.		Die Elektrische Tür kann jetzt bemalt werden.
@@ -538,6 +609,7 @@ Changelog Entries/mapMarkerIconDelayDesc	Text	 [new]	Map markers on the minimap 
 Changelog Entries/masterVolumeControlDesc	Text	 [new]	Added a Master volume option.		Eine Option für die Gesamtlautstärke wurde hinzugefügt.
 Changelog Entries/meadowMilkCanNowBeCookedDesc	Text	 [new]	Meadow Milk can now be cooked.		
 Changelog Entries/menuInitializeLoadTimeDesc	Text	 [new]	Improved how menus are initialized to reduce the game’s load time.		NO TRANSLATION NEEDED
+Changelog Entries/merchantSpawnInsideObjectsDesc	Text	 [new]	Fixed an issue where merchants would sometimes spawn inside objects and walls.		Ein Fehler wurde behoben, durch den Händler manchmal in Objekten und Wänden erschienen.
 Changelog Entries/minigunDisabledWhenBrokenDesc	Text	 [new]	The Scrap Minigun can no longer be charged up when at 0 durability.		
 Changelog Entries/minionDetonatorNotAffectNaturallyDyingMinionsDesc	Text	 [new]	Fixed minion detonators activating when a minion’s lifetime ended, which caused the minions to explode with no player input.		Ein Problem mit Unterling-Zündern wurde behoben, wodurch sie am Ende der Lebensdauer eines Unterlings aktiviert wurden, sodass die Unterlinge ohne Vorgabe des Spielers explodierten.
 Changelog Entries/minionDetonatorWrongSalvageMaterialDesc	Text	 [new]	The Minion Kindler should now drop the correct materials when salvaged.		Der Unterling-Befeuerer sollte jetzt die richtigen Materialien auswerfen, wenn er geborgen wird.
@@ -556,18 +628,27 @@ Changelog Entries/modDependencyMarkerDesc	Text	 [new]	Mods that are automaticall
 Changelog Entries/modDevConsoleCommandsDesc	Text	 [new]	QuantumConsole is now accessible to mod developers and can be switched on by setting MenuManager.enableConsole to true. It can then be opened in-game via CTRL + X.		
 Changelog Entries/modListMenu	Text	 [new]	A new mods menu has been added which shows the loading state of mods with the option to re-arrange their loading order as well as the source of installation for those mods.		
 Changelog Entries/modLocalizedDownloadSizeDesc	Text	 [new]	ModIO mod collection menu now displays mod size in localized “megabytes/kilobytes/bytes” text whenever unsubscribing from a mod.		NO TRANSLATION NEEDED
+Changelog Entries/modObjectIdsIndependentOfLoadOrderDesc	Text	 [new]	Fixed object IDs of modded objects depending on the order mods were loaded in, which could cause modded objects to get mixed up when the load order changed.		Ein Problem mit den Objekt-IDs modifizierter Objekte in Abhängigkeit von der Ladereihenfolge der Mods wurde behoben, wodurch modifizierte Objekte bei einer Änderung der Ladereihenfolge durcheinandergebracht wurden.
+Changelog Entries/modSdkHidePlaceableObjectsDesc	Text	 [new]	"Added a ""Hide Placeable Objects"" toggle to the ModSDK's custom scene editor, which hides placed objects in the Scene view so only tiles are visible. This makes it easier to paint tiles in scenes with lots of objects."		Ein „Hide Placeable Objects“-Schalter (platzierbare Objekte ausblenden) wurde ModSDKs Editor für benutzerdefinierte Szenen hinzugefügt. Dadurch werden platzierte Objekte in der Szenenansicht ausgeblendet, sodass nur Fliesen sichtbar sind. Damit wird es einfacher, Fliesen in Szenen mit zahlreichen Objekten zu bemalen.
+Changelog Entries/modSdkTilePreviewButtonsDesc	Text	 [new]	Tiles without an icon in the ModSDK's custom scene editor now get a button preview generated from their tileset sprite sheet instead of an empty button.		Die Schaltflächen für Fliesen, die in ModSDKs Editor für benutzerdefinierte Szenen kein Symbol gehabt haben, sind nicht mehr leer, sondern enthalten jetzt eine Vorschau, die aus dem Sprite Sheet ihres Tilesets generiert wird.
+Changelog Entries/modSdkWaterColorDesc	Text	 [new]	Water painted in the ModSDK's custom scene editor now uses its in-game color, making it easier to tell water types apart.		Das Wasser in ModSDKs Editor für benutzerdefinierte Szenen verwendet jetzt die Farbe, die es im Spiel hat, sodass es einfacher ist, unterschiedliche Wasserarten voneinander zu unterscheiden.
 Changelog Entries/moddableCustomScenesDesc	Text	 [new]	Custom Scene creation tools are now available in the ModSDK after completing the full asset import workflow. Building these scenes into a mod and then loading that mod will make the scenes spawn in-game.		
 Changelog Entries/moddableExistingPrefabsDesc	Text	 [new]	Most game objects can now be modded to behave or look differently.		
 Changelog Entries/moddableMapMarkersDesc	Text	 [new]	Player map markers are now configured using MapMarkerIconDataBlock, making it easy to add new icons or replace existing ones.		
 Changelog Entries/moddedPoolDefaultSizeDesc	Text	 [new]	When creating a new Pooled Mod Graphical Object Bank instance, the default sizes will now be 8 for Initial Size, 8 for Max Free Size and 1024 for Max Size.		Bei der Erstellung einer neuen „Pooled Mod Graphical Object Bank“-Instanz beträgt die Standardgröße jetzt für Initial Size 8, für Max Free Size 8 und für Max Size 1024.
+Changelog Entries/moddedTilesetTypesDesc	Text	 [new]	Fixed modded tilesets using a tilesetType value outside the Tileset enum causing other tilesets to go missing.		Ein Problem wurde behoben, wodurch bei der Verwendung modifizierter Tilesets, die einen tilesetType außerhalb der Tileset-Enum verwendeten, andere Tilesets verschwanden.
 Changelog Entries/moddingCKUsesSDBsDesc	Text	 [new]	Core Keeper now uses ScriptableDataBlocks which are just like ScriptableObjects but hold an address synced to the assets' GUID.		Core Keeper benutzt jetzt ScriptableDataBlocks, die genau wie ScriptableObjects funktionieren, aber eine Adresse haben, die mit der GUID der Assets synchronisiert ist.
+Changelog Entries/moddingElectricityAmountAccessorsDesc	Text	 [new]	Added two new methods to ElectricityConnectionCD, GetElectricityAmount and SetElectricityAmount, which will allow modders to get and set electricity amounts.		
 Changelog Entries/moddingGradientMapChangesDesc	Text	 [new]	Gradient Maps are now stored as a texture array inside of GradientMapDataBlocks.		Verlaufs-Maps werden jetzt als ein Texturarray innerhalb von GradientMapDataBlocks gespeichert.
 Changelog Entries/moddingPlayerCustomizationTableChangesDesc	Text	 [new]	PlayerCustomizationTable is now PlayerCustomizationTableDataBlock.		PlayerCustomizationTable hat jetzt die Bezeichnung PlayerCustomizationTableDataBlock.
+Changelog Entries/moddingPugTextPreviewTranslationsDesc	Text	 [new]	Fixed PugText previews in the Mod SDK not showing translations from TextDataBlocks.		
 Changelog Entries/moddingSpriteAssetChangesDesc	Text	 [new]	SpriteAssets are now SpriteAssetDataBlocks.		SpriteAssets haben jetzt die Bezeichnung SpriteAssetDataBlocks.
 Changelog Entries/moddingSpriteAssetSkinChangesDesc	Text	 [new]	SpriteAssetSkins are now SpriteAssetSkinDataBlocks.		SpriteAssetSkins haben jetzt die Bezeichnung SpriteAssetSkinDataBlocks.
 Changelog Entries/moddingSpriteObjectReferencesDesc	Text	 [new]	Sprite Objects now reference SpriteAssetDataBlocks and GradientMapDataBlocks.		Sprite-Objekte beziehen sich jetzt auf SpriteAssetDataBlocks und GradientMapDataBlocks.
 Changelog Entries/moddingSteamWorksLoadingAddedDesc	Text	 [new]	Mods can now be loaded from Steam Workshop as well.		Mods können jetzt auch aus dem Steam Workshop geladen werden.
 Changelog Entries/moreCustomMapMarkersDesc	Text	 [new]	Added 4 new map marker icons and changed the style of the existing ones.		
+Changelog Entries/mountCastTeleportEffectDesc	Text	 [new]	Teleport casting effects no longer linger when mounting or entering a vehicle during a cast.		Teleportationseffekte bleiben nicht mehr bestehen, wenn man während des Wirkens auf ein Reittier steigt oder in ein Fahrzeug einsteigt.
+Changelog Entries/mountDropsWhenKilledByBossesDesc	Text	 [new]	Mounts are no longer permanently removed when attacked by bosses.		Reittiere werden nicht mehr dauerhaft entfernt, wenn sie von Bossen angegriffen werden.
 Changelog Entries/mouseCursorSpriteAssetDesc	Text	 [new]	The Sprite Renderer on the mouse cursor has been upgraded to a SpriteAsset which can now be modded via the ScriptableDataBlock editor.		
 Changelog Entries/mouseGamepadMovementBlockDesc	Text	 [new]	Holding an item and closing the inventory while using a gamepad no longer results in a noticeable delay before the character can move again.		
 Changelog Entries/movedLitFloorDesc	Text	 [new]	Moved the Lit Floor to Carpenter's Table.		Der beleuchtete Boden ist zur Tischler-Werkbank verschoben worden.
@@ -575,6 +656,7 @@ Changelog Entries/movedStorageFullCheckLocationDesc	Text	 [new]	Moved the moment
 Changelog Entries/movedTableSawDesc	Text	 [new]	The Table Saw has been moved to the Tin Workbench.		Die Tischsäge ist zur Zinn-Werkbank verschoben worden.
 Changelog Entries/msStoreCrashUponQuitDesc	Text	 [new]	Fixed a crash while quitting the game.		Ein Spielabsturz beim Verlassen des Spiels wurde behoben.
 Changelog Entries/multiSelectTrashDesc	Text	 [new]	You can now select multiple items at once when trashing items.		Man kann bei der Entsorgung von Gegenständen jetzt mehrere Gegenstände gleichzeitig auswählen.
+Changelog Entries/mushroomGroundHoeFixDesc	Text	 [new]	Using a hoe to harvest Moorshrooms and Glowing Mushrooms no longer also removes the Mossy Soil/Muddled Moss beneath them.		Beim Ernten von Moorpilzen und Leuchtpilzen mit einer Hacke werden die darunterliegenden Blöcke Moosige Erde bzw. Durchsetzter Moos nicht mehr mit entfernt.
 Changelog Entries/mushroomWobbleDesc	Text	 [new]	Mushrooms are now mushy and wobbly when walked over, like plants.		
 Changelog Entries/newAndImprovedLoadingAnimationDesc	Text	 [new]	Added a new loading animation that is displayed before the logos when the game starts.		Eine neue Ladeanimation wurde hinzugefügt, die beim Spielstart vor den Logos angezeigt wird.
 Changelog Entries/newArmorSetDreamerDesc	Text	 [new]	Dreamer Set		Träumer-Set
@@ -590,6 +672,8 @@ Changelog Entries/newDespawnMinionMechanicDesc	Text	 [new]	The player can now al
 Changelog Entries/newMagicSkillTalentDesc	Text	 [new]	"Removed magic skill 'Firmly grounded' (Magic barrier regeneration delay reduced by 5–25%)
   * Magic barrier regeneration's delay baseline has been reduced by 25%.
   * Added new magic skill 'Mental Defense' (20–100% of additional max mana added as magic barrier)"		
+Changelog Entries/newMagicSkillTalentMagicBarrierDesc	Text	 [new]	Magic barrier regeneration's delay baseline has been reduced by 25%.		Ausgangswert der Regenerierungs-Verzögerung für magische Barriere wurde um 25 % reduziert.
+Changelog Entries/newMagicSkillTalentMentalDefenseDesc	Text	 [new]	"Added new magic skill ""Mental Defense"" (20–100% of additional max mana added as magic barrier)."		Neue Magie-Fertigkeit wurde hinzugefügt: „Mentale Verteidigung“ (20–100 % zusätzliches max. Mana als magische Barriere hinzugefügt).
 Changelog Entries/newMaxHealthItemDesc	Text	 [new]	Added 1 new item that permanently gives more max health.		1 neuer Gegenstand wurde hinzugefügt, der permanent mehr max. Gesundheit gewährt.
 Changelog Entries/newMiningSummoningTomeDesc	Text	 [new]	Added 1 new Summoning Tome that allows summoning a mining minion.		1 neuer Beschwörungsfoliant wurde hinzugefügt, der die Beschwörung eines Bergbau-Unterlings ermöglicht.
 Changelog Entries/newOSTSlimeBossesDesc	Text	 [new]	Introduced new soundtracks for the following boss fights:		
@@ -615,12 +699,17 @@ Changelog Entries/outlineIssuesDesc	Text	 [new]	Fixed an issue that caused outli
 Changelog Entries/outroNotPlayingGuestModeDesc	Text	 [new]	Fixed a bug where the final outro would not play if the world was in Guest mode with at least one non-admin player.		Ein Fehler wurde behoben, wodurch das letzte Outro nicht abspielte, wenn sich die Welt im Gastmodus mit mindestens einem Spieler befand, der kein Admin war.
 Changelog Entries/paintBrushToggleSizeDesc	Text	 [new]	It’s now possible to resize the affected area of all paint brushes up to 5x5.		
 Changelog Entries/petBedNameInconsistenciesDesc	Text	 [new]	Fixed several inconsistencies for how pet names were displayed after being placed in a pet bed.		Mehrere Probleme mit der inkonsistenten Anzeige von Haustiernamen nach deren Platzierung in ein Haustierbett wurden behoben.
+Changelog Entries/petDataBlockDesc	Text	 [new]	Pet skins and talent pools are now defined in PetDataBlocks, allowing mods to add new pets and new skins for existing pets.		
+Changelog Entries/petTalentDataBlockDesc	Text	 [new]	Pet talents are now defined in PetTalentDataBlocks, allowing mods to add new pet talents. Talents on existing pets are converted automatically.		
+Changelog Entries/petTrainingDummyCombatFixDesc	Text	 [new]	Pets now stop attacking Training Dummies after their owner leaves combat.		Haustiere hören jetzt auf, Trainingspuppen anzugreifen, sobald ihr Besitzer den Kampf verlässt.
 Changelog Entries/pickupBlockedByEnvironmentDesc	Text	 [new]	The player's item pickup-radius is now blocked by doors and walls.		Der Aufnahme-Radius des Spielers für Gegenstände wird jetzt von Türen und Wänden blockiert.
 Changelog Entries/pickupStandingNextToWallFixDesc	Text	 [new]	Fixed an issue where items would sometimes fail to be automatically pulled toward the player when standing near walls.		
 Changelog Entries/plantersAndPotsPaintableDesc	Text	 [new]	Planter Boxes and Decorative Pots are now paintable.		
 Changelog Entries/playerInventoryServerSessionDesc	Text	 [new]	Fixed an issue where the player inventory could be reverted to a previous state when connecting to a world whose save file had been copied from another save slot or machine.		
+Changelog Entries/playstation4ProfanityFilterIssueDesc	Text	 [new]	Fixed profanity filtering causing issues when playing offline.		Ein Fehler wurde behoben, durch den der Schimpfwortfilter beim Offline-Spielen Probleme verursachte.
 Changelog Entries/playstationCartographyTableDesc	Text	 [new]	Fixed Cartography Table not sending data in some situations.		Ein Problem wurde behoben, wodurch der Kartographie-Tisch in manchen Situationen keine Daten sendete.
 Changelog Entries/playstationTwoClientsSameLocationDesc	Text	 [new]	Fixed an issue that caused two clients from the same location to not be able to join the same session.		Ein Problem wurde behoben, wodurch zwei Clients am selben Standort nicht in der Lage waren, derselben Sitzung beizutreten.
+Changelog Entries/playstationWallTopDarknessDesc	Text	 [new]	Fixed the tops of walls being completely black.		Ein Fehler wurde behoben, durch den die Oberseiten von Wänden vollständig schwarz dargestellt wurden.
 Changelog Entries/playstationsImproveCartographyTableDesc	Text	 [new]	Improved the Cartography Table and fixed some issues related to it.		Der Kartographie-Tisch wurde verbessert und einige damit verbundene Probleme wurden behoben.
 Changelog Entries/pooledModGraphicalObjectBankDesc	Text	 [new]	All Graphical Prefabs which have a component that inherits from IPoolable will now automatically be pooled. In order to adjust the size of pooling or to disable it, modders may create a PooledModGraphicalObjectBank ScriptableObject via the Create menu.		
 Changelog Entries/popupStaysIfOpenWhenBannedDesc	Text	 [new]	Getting disconnected from a server while a popup dialog is dispayed no longer results in menus still being open in the background when returning to the main menu.		NO TRANSLATION NEEDED
@@ -628,6 +717,8 @@ Changelog Entries/pouchGamepadNavigationDesc	Text	 [new]	Putting pouches into no
 Changelog Entries/predictionSwitchDisabledDesc	Text	 [new]	Fixed an issue that would cause some inventory animations to play twice, item pickup animations to not play at all, and UI actions to feel unresponsive.		Ein Problem wurde behoben, wodurch manche Inventar-Animationen doppelt abspielten, Gegenstandsaufnahme-Animationen nicht abspielten und sich die UI-Reaktionen nicht reaktiv anfühlten.
 Changelog Entries/projectileLingeringDamageRemovedDesc	Text	 [new]	Projectiles should no longer deal damage for extended periods after they've collided with environment.		NO TRANSLATION NEEDED
 Changelog Entries/proximityMaterializerHoeableDesc	Text	 [new]	The following items can now be picked up with a hoe or shovel:		Die folgenden Gegenstände können jetzt mit einer Hacke oder einer Schaufel aufgenommen werden:
+Changelog Entries/puffLazyLoadingDesc	Text	 [new]	Add dynamic loading of some particle effects to improve memory performance.		
+Changelog Entries/pugTextPreviewSupportDesc	Text	 [new]	Made necessary runtime changes to add support for PugText previews in the ModSDK.		Notwendige Runtime-Änderungen vorgenommen, um PugText-Vorschauen im ModSDK zu unterstützen.
 Changelog Entries/pvpPredictionDisabledDesc	Text	 [new]	Fixed inconsistent PvP hit detection.		Inkonsistente PvP-Treffererkennung wurde behoben.
 Changelog Entries/pvpTeamsWrongColorDesc	Text	 [new]	Fixed issue where pvp teams would sometimes show wrong color after toggling pvp on and off.		
 Changelog Entries/raakarHomingProjectilesDespawnDesc	Text	 [new]	Ra-Akar's homing projectiles now despawn when the boss is defeated.		NO TRANSLATION NEEDED
@@ -640,20 +731,30 @@ Changelog Entries/reduceCoolDownForPortalsAndWaypointsDesc	Text	 [new]	Reduced a
 Changelog Entries/reduceCostOfLegenaryMiningPickDesc	Text	 [new]	Reduced the crafting cost of the Soul Seeker.		
 Changelog Entries/reduceMinionBaseDamageDesc	Text	 [new]	Rebalanced minion base damage to align with the new Scepters’ minion damage bonuses.		
 Changelog Entries/reduceSeaTentaclesDesc	Text	 [new]	Reduced the number of Tentacles that could spawn in the Sunken Sea and the damage they could cause.		
+Changelog Entries/relativeCoordinatesForCommandsDesc	Text	 [new]	Added support for relative coordinates in commands. Use ~ to refer to the player position, with optional offsets. For example if the player is at position 10,10 then ~,~ means 10,10 and ~5,~5 means 15,15.		
 Changelog Entries/removeBugBrainDesc	Text	 [new]	The Giant Bug Brain no longer drops from Ra-Akar, and is no longer a crafting requirement for Wind Organ of Wilderness (Druidra's summoning item).		Das Riesenkäfer-Gehirn ist nicht länger als Beute von Ra-Akar zu finden. Es wird auch nicht länger für die Fertigung des Windspiels der Wildnis benötigt (der Beschwörungsgegenstand für Druidra).
+Changelog Entries/removeCattivaCandyBarkDesc	Text	 [new]	Feeding pet candy to Cattiva no longer triggers a barking sound effect.		Das Verfüttern eines Leckerlis an Cattiva löst kein Bellgeräusch mehr aus.
 Changelog Entries/removeConsoleLoadingDelayDesc	Text	 [new]	Reduced load times when starting the game.		Die Ladezeiten beim Spielstart wurden reduziert.
 Changelog Entries/removeDoubleConditionPetCatDesc	Text	 [new]	Removed duplicate “Apply Burning” effect from the Embertail pet.		
 Changelog Entries/removeDuplicatedSpriteAssetsDesc	Text	 [new]	Fixed an issue that caused some sprites to be loaded into memory twice.		Ein Problem wurde behoben, wodurch manche Sprites doppelt in den Speicher geladen wurden.
 Changelog Entries/removeMeteorStaffLesserFromPuzzleDesc	Text	 [new]	Removed the Noxious Meteor Staff from some Forgotten Ruins puzzle scene rewards.		
 Changelog Entries/renamedFishingWorkbenchDesc	Text	 [new]	The Bait Workbench has been renamed to Fishing Workbench.		Die Köder-Werkbank wurde in Fischköder-Werkbank umbenannt.
 Changelog Entries/repaintTilesWithSameColorDesc	Text	 [new]	Walls and floors no longer indicate being unable to be painted when the player tries to paint it with the same Paint Brush color.		
+Changelog Entries/replaceRuntimeMaterialsDesc	Text	 [new]	Fixed an issue where UGC materials weren't being swapped to their runtime variants.		Ein Fehler wurde behoben, durch den UGC-Materialien nicht durch ihre Runtime-Varianten ersetzt wurden.
 Changelog Entries/requireLineOfSightForAffixPlacementDesc	Text	 [new]	Void Cavelings can no longer attack through walls.		
+Changelog Entries/restoreContinuousAttackDamageDesc	Text	 [new]	Fixed spike traps, drills and certain other hazards not dealing damage.		Ein Problem wurde behoben, wodurch Fallen, Bohrer und bestimmte andere Gefahren keinen Schaden verursachten.
+Changelog Entries/restoreNetworkPayloadCapacityDesc	Text	 [new]	Reverted a network data limit added in the 1.3.0.3 update.		Ein Netzwerk-Datenlimit, das im Update 1.3.0.3 hinzugefügt wurde, wurde rückgängig gemacht.
+Changelog Entries/reuseConditionBufferViewsDesc	Text	 [new]	Fixed an issue where condition buffers would be retrieved multiple times for the same entity when recomputing conditions.		
 Changelog Entries/rewordCrossplayMenuOptionDesc	Text	 [new]	Reworded the Crossplay option in the gameplay settings to clarify that this only affects playing with PC players who bought the game on a different storefront. The game currently does not support crossplay between PC and consoles.		NO TRANSLATION NEEDED
 Changelog Entries/rightClickHotbarToCraftLegendaryStaffDesc	Text	 [new]	Titan Breath can now be crafted by right clicking any of the materials on the hotbar.		
 Changelog Entries/robotBossArenaLagSpikeDesc	Text	 [new]	Fixed a lag spike when entering S.A.H.A.B.A.R.'s arena.		
+Changelog Entries/rootsNoLongerDestroyMultiTileObjectsDesc	Text	 [new]	Roots now correctly recognize the entire area occupied by large placed objects, such as large chests, and will no longer grow into and destroy them.		
+Changelog Entries/safeModeSkipsSteamWorkshopModsDesc	Text	 [new]	Fixed Steam Workshop mods still being loaded when launching the game with the no mods option.		Ein Problem wurde behoben, wodurch Mods aus dem Steam Workshop auch bei aktivierter „Keine Mods“-Option ins Spiel geladen wurden.
 Changelog Entries/scarabWingsBalanceDesc	Text	 [new]	Increased the amount of Scarab Wingcovers found in the Desert of Beginnings.		Die Anzahl an Skarabäus-Flügelpanzern in der Wüste der Anfänge wurde erhöht.
 Changelog Entries/scrollNotWorkingHighFramerateDesc	Text	 [new]	Fixed an issue where scrolling with a controller stick behaved incorrectly at high framerates.		Ein Problem wurde behoben, wodurch das Scrollen mit dem Stick eines Controllers bei hohen Framerates nicht richtig funktionierte.
 Changelog Entries/selectContentBundleWithGamepadDesc	Text	 [new]	"Activating a content bundle using a gamepad no longer results in a hidden ""Missing"" content bundle being selected."		Die Aktivierung eines Inhaltspakets mit einem Controller führt nicht länger dazu, dass ein „fehlendes“ Inhaltspaket ausgewählt wird.
+Changelog Entries/serializableModComponentDataDesc	Text	 [new]	Mods can now save their own component and buffer data in world saves by implementing the new IModSavedType interface.		
+Changelog Entries/serverGuestModeOptionDesc	Text	 [new]	Dedicated servers can now enable or disable guest mode using a command line argument or the server configuration file.		
 Changelog Entries/serverUpdateTrackerToleranceDesc	Text	 [new]	Suppressed excessive log warnings about host not keeping up with the update frequency target.		Überzogen lange Protokollwarnungen darüber, dass der Host nicht mit der vorgegebenen Update-Frequenz mithielt, wurden eingeschränkt.
 Changelog Entries/shadowMapNotUpdatingDesc	Text	 [new]	Fixed an issue where shadows would not update correctly when light quality was set to low.		
 Changelog Entries/shellsWobbleWhenHitDesc	Text	 [new]	Giant shells encountered in some world scenes now correctly wobble when hit.		
@@ -677,6 +778,7 @@ Changelog Entries/spawnMaxAmountMinionsChangelogDesc	Text	 [new]	Introduced the 
 Changelog Entries/spawningInPassageToFastDesc	Text	 [new]	Fixed an issue that caused enemies to spawn too frequently in the Passage.		Ein Problem wurde behoben, wodurch Feinde in der Passage zu häufig spawnten.
 Changelog Entries/specificControllablesDropAndTransferOnPlayerDeathDesc	Text	 [new]	If the player dies while seated in a boat, minecart, or go-kart, the vehicle is now dropped and transferred to the player's inventory.		
 Changelog Entries/specificItemsIgnoreTransferOnPlayerDeathDesc	Text	 [new]	Boats, minecarts, and go-karts no longer transfer to the player’s grave on death.		
+Changelog Entries/splitterMergeLogicDesc	Text	 [new]	Fixed an issue where Conveyor Belt Splitters would give inconsistent results when two or more item stacks reached the splitters simultaneously.		
 Changelog Entries/stabilityWallBossDesc	Text	 [new]	Improved Urschleim's stability to prevent crashes in certain circumstances.		
 Changelog Entries/startlightNautilusRPCDesc	Text	 [new]	Fixed a bug that sometimes prevented the Starlight Nautilus achievement from triggering.		NO TRANSLATION NEEDED
 Changelog Entries/steamOfflineWorldsDesc	Text	 [new]	Starting a world while not having an internet connection no longer causes the loading screen to stay indefinitely.		Der Start einer Welt bei einer fehlenden Internetverbindung führt nicht länger dazu, dass der Ladebildschirm dauerhaft bestehen bleibt.
@@ -690,13 +792,19 @@ Changelog Entries/switchTextureResolutionChangeDesc	Text	 [new]	Changed some tex
 Changelog Entries/switchUniqueLocationMisplacementFixDesc	Text	 [new]	Fixed unique dungeons and locations being spawned to wrong biomes.		
 Changelog Entries/tempJobInWorldSavesDesc	Text	 [new]	Fixed a potential crash caused by memory being deallocated prematurely when preparing to save the world.		
 Changelog Entries/textLocalizationFixesDesc	Text	 [new]	Improved text and translations across multiple languages.		
+Changelog Entries/thaiIncorrectRenderingDesc	Text	 [new]	Fixed an issue where text in Thai would render incorrectly.		Ein Fehler wurde behoben, durch den thailändischer Text falsch dargestellt wurde.
+Changelog Entries/thinGlassWallPlacementDesc	Text	 [new]	Thin Glass Walls can now be placed beside other walls without the placement being blocked.		Dünne Glaswände können jetzt neben anderen Wänden platziert werden, ohne dass die Platzierung blockiert wird.
 Changelog Entries/threeNewPotionsDesc	Text	 [new]	Added 3 new potions:		3 neue Tränke wurden hinzugefügt:
 Changelog Entries/tileDamageNoScaleWithExplosiveDamageDesc	Text	 [new]	Explosion damage to tiles no longer scales with increased explosion damage effects.		Explosionsschaden auf Fliesen skaliert nicht länger mit erhöhten Explosionsschaden-Effekten.
+Changelog Entries/titanBreathSecondaryAimDesc	Text	 [new]	Titan Breath now plays its aiming animation while charging its secondary attack.		Der Titanen-Atem spielt beim Aufladen seines Sekundärangriffs jetzt die Zielanimation ab.
 Changelog Entries/titanShrineGuidanceExplanationDesc	Text	 [new]	The Core will now guide players to Titan Shrines, which lead the way to the next step in the game's progression. At these ancient structures, players can craft scanners and summoning items, and unlock a waypoint.		
 Changelog Entries/titanShrineThroughContentBundleDesc	Text	 [new]	These Titan Shrines can be added to worlds created before the 1.2 update through a new Content Bundle, which can be found in the world settings screen.		
 Changelog Entries/titansBreathHoverTextFixDesc	Text	 [new]	Hovering Titan Breath's buff icon now displays the correct percentage.		Der Schwebetext des Buff-Symbols von Titanen-Atem zeigt jetzt den richtigen Prozentsatz an.
 Changelog Entries/toggleLockInventoryManagementCrashDesc	Text	 [new]	Fixed crash caused by moving items in inventory after using locking or quick trash.		
 Changelog Entries/toggleLockInventoryManagementUnresponsiveDesc	Text	 [new]	Fixed a scenario where the game would become unresponsive when moving items in the inventory after using the Item Locking or Item Removal features.		Ein Szenario wurde behoben, in dem das Spiel nicht mehr reagierte, wenn man die Funktionen Gegenstandssperrung oder Gegenstandsentfernung benutzte und im Anschluss Gegenstände im Inventar bewegte.
+Changelog Entries/toggleModsInModListDesc	Text	 [new]	Mods can now be enabled or disabled from the in-game mod list menu. Changes take effect after restarting the game, and mods that other enabled mods depend on cannot be disabled.		
+Changelog Entries/torchPlacementNearWallsDesc	Text	 [new]	Torches can now be placed on walls when the player is standing close to them.		Fackeln können jetzt an Wänden platziert werden, wenn der Spieler nahe genug davor steht.
+Changelog Entries/trainingDummyAncientWiresPickupFixDesc	Text	 [new]	Fixed an issue where Training Dummies placed on Ancient Wire could not be picked up with a shovel.		Ein Problem wurde behoben, wodurch Trainingspuppen, die auf Antikem Kabel platziert wurden, nicht mit einer Schaufel aufgenommen werden konnten.
 Changelog Entries/twoNewExcavationMaterialsDesc	Text	 [new]	Added 2 new materials found in the Breaker's Reach:		2 neue Materialien wurden hinzugefügt, die in der Brecherweite gefunden werden können:
 Changelog Entries/uniqueAmberBoulderSceneDesc	Text	 [new]	The Amber Boulder scene is now guaranteed to spawn once per world. This only applies to newly created worlds.		Die Bernsteinfelsen-Szene spawnt jetzt garantiert einmal pro Welt. Dies wirkt sich nur auf bereits erschaffene Welten aus.
 Changelog Entries/unity2022362upgradeDesc	Text	 [new]	Upgraded Unity engine from version 2022.3.50f1 to 2022.3.62f2.		Die Unity-Engine wurde von Version 2022.3.50f1 auf 2022.3.62f2 aktualisiert.
@@ -722,6 +830,7 @@ Changelog Entries/updatedUIButtonDescriptionColorsDesc	Text	 [new]	Updated the c
 Changelog Entries/urschleimCrashFixDesc	Text	 [new]	Fixed some rare game crashes during the Urschleim boss fight.		
 Changelog Entries/vehicleTurnAxisIssueDesc	Text	 [new]	Vehicles now turn equally with keyboard and controller.		
 Changelog Entries/vehicleTurnBindingDesc	Text	 [new]	Added key binding options for vehicle turning and breaking.		
+Changelog Entries/voidArmorExplosionAfterDeathDesc	Text	 [new]	Fixed an issue where the Void-Fused armor set bonus could trigger an explosion after the player respawned, even though the explosion should have been canceled on death.		Ein Problem wurde behoben, wodurch der Setbonus der Leeren-Rüstung nach dem Respawn des Spielers eine Explosion auslösen konnte, obwohl die Explosion bei seinem Tod negiert werden sollte.
 Changelog Entries/voidHydraForceChestSpawnDesc	Text	 [new]	Prevented the Oblidra Chest from spawning inside walls.		Die Oblidra-Kiste sollte nicht in Wänden spawnen.
 Changelog Entries/wallBossMultipleSummoningIdolsDesc	Text	 [new]	Improved the way Primeval Slime Cells are used, in order to avoid consuming multiple of them at once.		
 Changelog Entries/wallBossSummonScansAllMarkersDesc	Text	 [new]	Successfully consuming the Primeval Slime Cell no longer causes all scannable map markers to become visible.		Der erfolgreiche Verbrauch der Urschleimzelle führt nicht länger dazu, dass alle scanbaren Kartenmarkierungen sichtbar werden.
@@ -931,6 +1040,8 @@ Conditions/FishStartsCloserToBeReeledIn	Text		Fish starts {0}% closer to be reel
 Conditions/GainArmorAtLowHealth	Text		{0}% armor while at low health	{0}% pancerza przy niskim poziomie zdrowia	{0} % Rüstung bei niedriger Gesundheit
 Conditions/GainAttackSpeedBoostAfterDodge	Text		{0}% melee and range attack speed for a short duration after dodging	{0}% szybkości ataku w zwarciu i dystansowego przez krótki czas po wykonaniu uniku	{0}% Nah- und Fernkampf-Angriffsgeschwindigkeit für eine kurze Zeit nach dem Ausweichen
 Conditions/GainAttackSpeedFromMissingHealth	Text		Attack speed is increased by 0.2% for every percentage of missing health	Prędkość ataku wzrasta o 0,2% za każdy procent brakującego zdrowia.	Angriffsgeschwindigkeit steigt für jedes Prozent fehlender Gesundheit um 0,2 %
+Conditions/GainCookingLevelAsArmor	Text		{0} armor per Cooking skill level	{0} punktów pancerza za każdy poziom umiejętności gotowania	{0} Rüstung pro Kochen-Fertigkeit-Stufe
+Conditions/GainCookingLevelAsArmorPercentage	Text		{0}% armor per Cooking skill level	{0}% pancerza za każdy poziom umiejętności gotowania	{0} % Rüstung pro Kochen-Fertigkeit-Stufe
 Conditions/GainCriticalHitChanceFromStandingStill	Text		{0}% critical hit chance after standing still for 3 sec 	{0}% szansy na trafienie krytyczne po staniu przez 3 sekundy	{0} % kurzfristige kritische Trefferchance nach dem Stillstehen
 Conditions/GainDamageIncreaseAfterMining	Text		{0}% damage for a short duration after mining a wall	{0}% obrażeń przez krótki czas po wydobyciu ściany	{0} % Schaden für kurze Zeit nach dem Abbau einer Wand
 Conditions/GainDamageIncreaseAtLowHealth	Text		{0}% damage while at low health	{0}% obrażeń przy niskim poziomie zdrowia	{0} % Schaden bei niedriger Gesundheit
@@ -989,6 +1100,7 @@ Conditions/IncreaseLegendaryMiningPickAoeOnHit	Text		Hits charge the secondary u
 Conditions/IncreaseManaCostAndMagicDamagePercentage	Text		{0}% increased mana cost and magic damage per Titan Breath attack	{0}% wzrostu kosztu many i obrażeń magicznych za każdy atak Oddechem Tytana.	{0} % mehr Manakosten und Magieschaden pro Titanen-Atem-Angriff
 Conditions/IncreaseManaCostAndMagicDamagePercentagePerSecond	Text		{0}% increased mana cost and magic damage per beam attack up to 400%	{0}% wzrostu kosztu many i obrażeń magicznych za każdy atak wiązką, do 400%.	{0} % mehr Manakosten und Magieschaden pro Strahlenangriff bis zu 400 %
 Conditions/IncreaseSequenceExplosionTotalMaxExplosionsOnHit	Text		Each hit gives the secondary use an extra explosion	Każde uderzenie daje dodatkową eksplozję dodatkowej umiejętności	Jeder Treffer gewährt dem Sekundärzweck eine zusätzliche Explosion
+Conditions/IncreasedAllDamagePercentageWhileAdjacentToWater	Text		{0}% damage while adjacent to water	{0}% obrażeń, gdy w pobliżu wody	{0} % Schaden neben Wasser
 Conditions/IncreasedAppliedStunDuration	Text		{0}% longer stun durations	{0}% dłuższy czas trwania ogłuszenia	{0} % längere Dauer der Betäubung
 Conditions/IncreasedArmorPercentageWhileAdjacentToWater	Text		{0}% armor while adjacent to water	{0}% pancerza podczas przebywania w pobliżu wody	{0} % zusätzliche Rüstung in der Nähe von Wasser
 Conditions/IncreasedBoatSpeed	Text		{0}% boat speed	{0}% prędkości łodzi	{0} % Bootsgeschwindigkeit
@@ -1224,6 +1336,14 @@ ContentBundles/AbioticFactor	Text		Abiotic Factor Collab	Współpraca z Abiotic 
 ContentBundles/AbioticFactorDesc	Text		A fragment of a research facility has appeared through an extradimensional rift! Adding this bundle may overwrite an already explored area in the Forgotten Ruins.	Fragment ośrodka badawczego pojawił się poprzez międzywymiarową szczelinę! Dodanie tego pakietu może nadpisać już zbadany obszar w Zapomnianych ruinach.	Ein Fragment einer Forschungseinrichtung ist aus einem extradimensionalen Riss aufgetaucht! Wird dieses Paket hinzugefügt, könnte ein bereits erforschtes Gebiet in den Vergessenen Ruinen überschrieben werden.
 ContentBundles/BiomeStatues	Text		Titan Shrines	Świątynie Tytanów	Titanschreine
 ContentBundles/BiomeStatuesDesc	Text		Mystical monuments capable of calling upon titans have surfaced! Adding this bundle may overwrite some already explored areas in Azeos' Wilderness, the Sunken Sea, the Desert of Beginnings, and the Shimmering Frontier.	Pojawiły się mistyczne monumenty zdolne przywoływać tytanów! Dodanie tego pakietu może spowodować nadpisanie niektórych już zbadanych obszarów w Dziczy Azeosa, Zatopionym Morzu, Pustyni Początków i Lśniącej Granicy.	Mysteriöse Monumente sind aufgetaucht, welche die Macht haben, Titanen herbeizurufen! Wird dieses Bündel hinzugefügt, könnten einige bereits erforschte Gebiete in Azeos' Wildnis, dem Versunkenen Meer, der Wüste der Anfänge und der Schimmernden Grenze überschrieben werden.
+ContentBundles/DaveTheDiver	Text		Dave the Diver Collab	Współpraca z Dave the Diver	Kollaboration mit Dave the Diver
+ContentBundles/DaveTheDiverDesc	Text		"A seafood restaurant has sunken through a 'blue hole' and ended up in the marine underground!
+
+Adding this bundle may overwrite an already explored area in the Sunken Sea."	"Restauracja serwująca owoce morza zatonęła w 'niebieskiej dziurze' i znalazła się w głębokim morzu!
+
+Dodanie tego pakietu może spowodować nadpisanie już zbadanego obszaru w Głębinach Morza."	"Ein Meeresfrüchte-Restaurant ist in einem „blauen Loch“ versunken und im maritimen Untergrund gelandet!
+
+Wird dieses Paket hinzugefügt, könnte ein bereits erforschtes Gebiet im Versunkenen Meer überschrieben werden."
 ContentBundles/GiantCicadaBossDungeon	Text		Queen of the Burrowed Sands	Królowa Zakopanych Piasków	Königin der Verborgenen Sande
 ContentBundles/GiantCicadaBossDungeonDesc	Text		A dangerous enemy has appeared! Adding this bundle may overwrite some already explored areas in the Desert of Beginnings.	Pojawił się niebezpieczny wróg! Dodanie tego pakietu może spowodować nadpisanie niektórych już zbadanych obszarów na Pustyni Początku.	Ein gefährlicher Feind ist aufgetaucht! Wird dieses Bündel hinzugefügt, könnten einige bereits erforschte Gebiete in der Wüste der Anfänge überschrieben werden.
 ContentBundles/GuaranteedOases	Text		Guaranteed Oases	Gwarantowane Oazy	Garantierte Oasen
@@ -1233,18 +1353,20 @@ ContentBundles/LegendaryScepterDungeonDesc	Text		"A foreboding pentagram of alta
 
 Adding this bundle may overwrite an already explored area in the Desert of Beginnings."	"Złowieszczy pentagram złożony z ołtarzy zjawił się na powierzchni!
 
-Dodanie tego pakietu może nadpisać już zbadany obszar na Pustyni Początków."	"""Ein Unheil verkündendes Pentagramm ist erschienen!
+Dodanie tego pakietu może nadpisać już zbadany obszar na Pustyni Początków."	"""""Ein Unheil verkündendes Pentagramm ist erschienen!
 
 Wird dieses Bündel hinzugefügt, könnte ein bereits erforschtes Gebiet in der Wüste der Anfänge überschrieben werden.""
+""
 "
 ContentBundles/MossBiomeDungeons	Text		Guaranteed Bryobasks	Gwarantowane Bryobaski	Garantierte Bryowonnen
 ContentBundles/MossBiomeDungeonsDesc	Text		"Insular dens of the evergreen and ever-prehistoric have been unearthed!
 
 Adding this bundle may overwrite some already explored areas in the Forgotten Ruins."	"Odkryto zapomniane legowiska wiecznie zielonych i wiecznie prehistorycznych stworzeń!
 
-Dodanie tego pakietu może spowodować nadpisanie niektórych już zbadanych obszarów w Zapomnianych Ruinach."	"""Inselartige Baue rund um das Immergrüne und das ewige Prähistorische wurden entdeckt!
+Dodanie tego pakietu może spowodować nadpisanie niektórych już zbadanych obszarów w Zapomnianych Ruinach."	"""""Inselartige Baue rund um das Immergrüne und das ewige Prähistorische wurden entdeckt!
 
 Wird dieses Bündel hinzugefügt, könnten einige bereits erforschte Gebiete in den Vergessenen Ruinen überschrieben werden.""
+""
 "
 ContentBundles/NatureBiomeCicadas	Text		The Queen's Offspring	Potomstwo Królowej	Die Nachkommen der Königin
 ContentBundles/NatureBiomeCicadasDesc	Text		The Queen's influence extends into nearby areas as well. Adding this bundle introduces a new enemy type to Azeos' Wilderness, which might overwrite some already explored areas in this biome.	Wpływy królowej rozciągają się również na pobliskie obszary. Dodanie tego pakietu wprowadza nowy typ wroga do Dziczy Azeosa, który może zastąpić niektóre już zbadane obszary w tym biomie.	Der Einfluss der Königin weitet sich auch auf Gebiete in der Nähe aus. Wird dieses Paket hinzugefügt, wird eine neue Feindart in Azeos' Wildnis eingeführt. Dadurch könnten einige bereits erforschte Gebiete in diesem Biom überschrieben werden.
@@ -1487,7 +1609,7 @@ Credits/AssociateProducer	Text		Associate Producer	Współpracownik ds. produkcj
 Credits/AssociateProductManager	Text		Associate Product Manager	Zastępca kierownika produktu	Associate Product Manager
 Credits/Association71Consulting	Text		"In Association with Marketing & PR Studio		
 71 Consulting"	"We współpracy z Marketing & PR Studio
-71 Consulting"	"""""""""""""""""""""""""""""""""""In Zusammenarbeit mit Marketing- und PR-Studio				
+71 Consulting"	"""""""""""""""""""""""""""""""""""""In Zusammenarbeit mit Marketing- und PR-Studio				
 71 Consulting""					
 ""					
 ""					
@@ -1505,10 +1627,11 @@ Credits/Association71Consulting	Text		"In Association with Marketing & PR Studio
 ""
 ""
 ""
+""
 "
 Credits/AssociationAceAgency	Text		"In Association with Localization Studio		
 ACE Agency"	"We współpracy z agencją lokalizacyjną
-Studio ACE"	"""""""""""""""""""""""""""""""""""In Zusammenarbeit mit der Lokalisierungsagentur				
+Studio ACE"	"""""""""""""""""""""""""""""""""""""In Zusammenarbeit mit der Lokalisierungsagentur				
 ACE Agency""					
 ""					
 ""					
@@ -1526,10 +1649,11 @@ ACE Agency""
 ""
 ""
 ""
+""
 "
 Credits/AssociationDreamLoop	Text		"In Association with Console Porting Studio		
 Dreamloop Games"	"We współpracy z konsolowym studiem portującym
-Dreamloop Games"	"""""""""""""""""""""""""""""""""""In Zusammenarbeit mit dem Konsolen-Portierungsstudio				
+Dreamloop Games"	"""""""""""""""""""""""""""""""""""""In Zusammenarbeit mit dem Konsolen-Portierungsstudio				
 Dreamloop Games""					
 ""					
 ""					
@@ -1547,10 +1671,11 @@ Dreamloop Games""
 ""
 ""
 ""
+""
 "
 Credits/AssociationEnzyme	Text		"In Association with Compatibility Testing Studio		
 Enzyme"	"We współpracy z Studio Enzyme
-Zajmującym się testowaniem kompatybilności"	"""""""""""""""""""""""""""""""""""In Zusammenarbeit mit dem Studio für Kompatibilitätstests				
+Zajmującym się testowaniem kompatybilności"	"""""""""""""""""""""""""""""""""""""In Zusammenarbeit mit dem Studio für Kompatibilitätstests				
 Enzyme""					
 ""					
 ""					
@@ -1568,10 +1693,11 @@ Enzyme""
 ""
 ""
 ""
+""
 "
 Credits/AssociationKeywordsIndia	Text		"In Association with PC FQA Studio		
 Keywords India"	"We współpracy z PC FQA Studio	
-Keywords India"	"""""""""""""""""""""""""""""""""""In Zusammenarbeit mit dem Studio für PC-FQA				
+Keywords India"	"""""""""""""""""""""""""""""""""""""In Zusammenarbeit mit dem Studio für PC-FQA				
 Keywords India""					
 ""					
 ""					
@@ -1589,10 +1715,11 @@ Keywords India""
 ""
 ""
 ""
+""
 "
 Credits/AssociationLionbridge	Text		"In Association with PC and Console FQA Studio		
 Lionbridge Games"	"We współpracy z PC and Console FQA Studio
-Lionbridge Games"	"""""""""""""""""""""""""""""""""""In Zusammenarbeit mit dem Studio für PC- und Konsolen-QA				
+Lionbridge Games"	"""""""""""""""""""""""""""""""""""""In Zusammenarbeit mit dem Studio für PC- und Konsolen-QA				
 Lionbridge Games""					
 ""					
 ""					
@@ -1601,6 +1728,7 @@ Lionbridge Games""
 ""					
 ""					
 ""					
+""
 ""
 ""
 ""
@@ -1613,7 +1741,7 @@ Lionbridge Games""
 "
 Credits/AssociationLionbridgeLQA	Text		"In Association with PC and Console LQA Studio		
 Lionbridge Games"	"We współpracy z PC and Console LQA Studio
-Lionbridge Games"	"""""""""""""""""""""""""""""""""""In Zusammenarbeit mit dem Studio für PC- und Konsolen-LQA				
+Lionbridge Games"	"""""""""""""""""""""""""""""""""""""In Zusammenarbeit mit dem Studio für PC- und Konsolen-LQA				
 Lionbridge Games""					
 ""					
 ""					
@@ -1631,10 +1759,11 @@ Lionbridge Games""
 ""
 ""
 ""
+""
 "
 Credits/AssociationLocalizeDirect	Text		"In Association with PC LQA Studio		
 LocalizeDirect"	"We współpracy z PC LQA Studio
-LocalizeDirect"	"""""""""""""""""""""""""""""""""""In Zusammenarbeit mit dem Studio für PC-LQA				
+LocalizeDirect"	"""""""""""""""""""""""""""""""""""""In Zusammenarbeit mit dem Studio für PC-LQA				
 LocalizeDirect""					
 ""					
 ""					
@@ -1652,10 +1781,11 @@ LocalizeDirect""
 ""
 ""
 ""
+""
 "
 Credits/AssociationOhCreative	Text		"In Association with Marketing Studio		
 OH Creative"	"We współpracy z Marketing Studio
-OH Creative"	"""""""""""""""""""""""""""""""""""In Zusammenarbeit mit Marketingstudio				
+OH Creative"	"""""""""""""""""""""""""""""""""""""In Zusammenarbeit mit Marketingstudio				
 OH Creative""					
 ""					
 ""					
@@ -1673,11 +1803,13 @@ OH Creative""
 ""
 ""
 ""
+""
 "
 Credits/AssociationPiktiv	Text		"In Association with Nintendo Switch 2 Porting Studio
 Piktiv"	"We współpracy z Nintendo Switch 2 Porting Studio
-Piktiv"	"""""""""""""""""In Zusammenarbeit mit dem Switch 2-Portierungsstudio
+Piktiv"	"""""""""""""""""""In Zusammenarbeit mit dem Switch 2-Portierungsstudio
 Piktiv""
+""
 ""
 ""
 ""
@@ -1688,7 +1820,7 @@ Piktiv""
 "
 Credits/AssociationPlaytropic	Text		"In Association with PC and Console FQA Studio		
 Playtropic Video Game Services"	"We współpracy z PC and Console FQA Studio
-Playtropic Video Game Services"	"""""""""""""""""""""""""""""""""""In Zusammenarbeit mit dem Studio für PC- und Konsolen-FQA				
+Playtropic Video Game Services"	"""""""""""""""""""""""""""""""""""""In Zusammenarbeit mit dem Studio für PC- und Konsolen-FQA				
 Playtropic Videogame Services""					
 ""					
 ""					
@@ -1706,10 +1838,11 @@ Playtropic Videogame Services""
 ""
 ""
 ""
+""
 "
 Credits/AssociationTestify	Text		"In Association with Testing Studio		
 Testify"	"We współpracy z testerskim studiem
-Testify Studio "	"""""""""""""""""""""""""""""""""""In Zusammenarbeit mit dem Teststudio				
+Testify Studio "	"""""""""""""""""""""""""""""""""""""In Zusammenarbeit mit dem Teststudio				
 Testify""					
 ""					
 ""					
@@ -1718,6 +1851,7 @@ Testify""
 ""					
 ""					
 ""					
+""
 ""
 ""
 ""
@@ -1821,7 +1955,7 @@ Credits/PCandConsoleQA	Text		PC and Console QA	Kontrola jakości na komputerze i
 Credits/PRAndCommunications	Text		PR and Communications	PR i komunikacja	PR und Kommunikation
 Credits/PartneredFireshine	Text		"Partnered with Publisher		
 Fireshine Games "	"Współpraca z wydawcą				
-Fireshine Games"	"""""""""""""""""""""""""""""""""""In Partnerschaft mit dem Publisher				
+Fireshine Games"	"""""""""""""""""""""""""""""""""""""In Partnerschaft mit dem Publisher				
 Fireshine""					
 ""					
 ""					
@@ -1830,6 +1964,7 @@ Fireshine""
 ""					
 ""					
 ""					
+""
 ""
 ""
 ""
@@ -1963,10 +2098,11 @@ CreditsNames/Burgle	Text		Burgle_Official	Burgle_Official	Burgle_Official
 CreditsNames/CamillaDavelBraga	Text		Camilla Davel Braga	Camilla Davel Braga	Camilla Davel Braga
 CreditsNames/CarlWilliamLindkvist	Text		Carl-William Lindkvist	Carl-William Lindkvist	Carl-William Lindkvist
 CreditsNames/CarlosMartinezRiveiro	Text		Carlos Martínez Riveiro	Carlos Martínez Riveiro	Carlos Martínez Riveiro
-CreditsNames/CarriganTessSevedge	Text		"Carrigan ""Tess"" Sevedge"	"Carrigan ""Tess"" Sevedge"	"""""""""""""""""""""""""""Carrigan ""Tess"" Sevedge""
+CreditsNames/CarriganTessSevedge	Text		"Carrigan ""Tess"" Sevedge"	"Carrigan ""Tess"" Sevedge"	"""""""""""""""""""""""""""""Carrigan ""Tess"" Sevedge""
 ""					
 ""					
 ""					
+""
 ""
 ""
 ""
@@ -2344,8 +2480,9 @@ Emotes/ItDoesntDoAnything	Text	Shown when trying to interact with something that
 Emotes/ItsEmpty	Text	Used when for example the water can is empty	It's empty	Jest pusta	Leer
 Emotes/ItsPowerRemainsSealedDesc	Text		"Its energy is sealed for now.
 It can be activated in a future update."	"Póki co energia jest zapieczętowana.
-Może zostać aktywowana w przyszłej aktualizacji."	"""""""""""""""""Seine Energie ist fürs Erste versiegelt.
+Może zostać aktywowana w przyszłej aktualizacji."	"""""""""""""""""""Seine Energie ist fürs Erste versiegelt.
 Er kann in einem kommenden Update aktiviert werden.""
+""
 ""
 ""
 ""
@@ -2396,7 +2533,7 @@ Emotes/TutorialSmeltOre	Text		This ore isn't very useful unless I smelt it down.
 Emotes/UnlockedInEarlyAccess	Text		Unlocked in Early Access	Odblokowane w ramach wczesnego dostępu	Im Early Access freigeschaltet
 Emotes/UnlocksAtLaunch	Text		"Continue your exploration beyond the wall at 1.0,		
 unlocks August 27th 2024. "	"Kontynuuj eksplorację poza murem w wersji 1.0,				
-Zostanie odblokowana 27 sierpnia 2024 r."	"""""""""""""""""""""""""""""""""""Setze die Erkundung jenseits der Wand mit 1.0 fort.				
+Zostanie odblokowana 27 sierpnia 2024 r."	"""""""""""""""""""""""""""""""""""""Setze die Erkundung jenseits der Wand mit 1.0 fort.				
 Die Freischaltung erfolgt am 27. August 2024""					
 ""					
 ""					
@@ -2405,6 +2542,7 @@ Die Freischaltung erfolgt am 27. August 2024""
 ""					
 ""					
 ""					
+""
 ""
 ""
 ""
@@ -2442,6 +2580,9 @@ Error/InvalidAccess	Text		Invalid access	Nieprawidłowy dostęp	Ungültiger Zugr
 Error/InvalidRpc	Text		Invalid network message	Nieprawidłowy komunikat sieciowy	Ungültige Netzwerkmeldung
 Error/MaxConnectionAttempts	Text		Connection failed after too many retries	Połączenie nie powiodło się po zbyt wielu próbach	Verbindung nach zu vielen Versuchen fehlgeschlagen
 Error/MaxSessionTimeReached	Text		Maximum session time reached.	Osiągnięto maksymalny czas sesji.	Maximale Sitzungszeit erreicht.
+Error/ModAlreadyLoadedFromSource	Text		This mod is already loaded from {0}. This copy was not loaded.	Ten mod został już załadowany z {0}. Kopia nie została załadowana.	Diese Mod wurde bereits hieraus geladen: {0}. Diese Kopie wurde nicht geladen.
+Error/ModDataMismatch	Text		Some saved mod data could not be loaded. Continuing will permanently remove that data. This cannot be undone. Continue anyway?	Nie udało się załadować niektórych zapisanych danych modów. Kontynuowanie spowoduje trwałe usunięcie tych danych. Tej czynności nie można cofnąć. Czy chcesz mimo to kontynuować?	Einige gespeicherte Mod-Daten konnten nicht geladen werden. Wenn du fortfährst, werden diese Daten permanent entfernt. Dies kann nicht rückgängig gemacht werden. Trotzdem fortfahren?
+Error/ModVersionTooHigh	Text		This world has saved data from a newer version of a mod than what's currently installed.{0} Update your mods before loading this world.	Ten świat zawiera dane zapisane z nowszej wersji modu niż ta, która jest obecnie zainstalowana. {0} Zaktualizuj swoje mody przed załadowaniem tego świata.	Diese Welt enthält gespeicherte Daten einer Version einer Mod, die neuer ist als die aktuell installierte: {0}. Aktualisiere deine Mods, bevor du diese Welt lädst.
 Error/MultiplayerDisabledDueToError	Text		Connection to the multiplayer backend was lost. To re-enable multiplayer, exit and reopen the game world.	Połączenie z backendem trybu wieloosobowego zostało utracone. Aby ponownie włączyć tryb wieloosobowy, zamknij i ponownie otwórz świat gry.	Die Verbindung zum Multiplayer-Backend wurde unterbrochen. Um Multiplayer zu reaktiveren, musst du die Welt verlassen und neu öffnen.
 Error/MultiplayerNonSteamNotAvailable	Text		Multiplayer with players outside of Steam is not available.	Tryb wieloosobowy z graczami spoza Steam nie jest dostępny.	Der Multiplayer-Modus ist mit Nicht-Steam-Spielern nicht verfügbar.
 Error/MultiplayerNotAvailable	Text		Multiplayer is not available.	Tryb wieloosobowy nie jest dostępny.	Der Multiplayer-Modus ist nicht verfügbar.
@@ -2460,7 +2601,7 @@ Error/Reconnecting	Text		"Trying to reconnect
 (Step {0}/{1}: {2})					
 "	"Próba przywrócenia połączenia				
 (Krok {0}/{1}: {2})					
-"	"""""""""""""""""""""""""""""""""Es wird versucht, eine Verbindung wiederherzustellen				
+"	"""""""""""""""""""""""""""""""""""Es wird versucht, eine Verbindung wiederherzustellen				
 (Schritt {0}/{1}: {2})""					
 ""					
 ""					
@@ -2468,6 +2609,7 @@ Error/Reconnecting	Text		"Trying to reconnect
 ""					
 ""					
 ""					
+""
 ""
 ""
 ""
@@ -2864,6 +3006,7 @@ ItemCategory/Environment_Block	Text	As in a piece of block used for building a w
 ItemCategory/Environment_CityBiome	Text		Metropolis biome 	Biom metropolitalny	Stadt-Biom
 ItemCategory/Environment_ClayBiome	Text		Clay biome	Biom gliniasty	Lehm-Biom
 ItemCategory/Environment_CrystalBiome	Text		Shimmering biome 	Lśniący biom	Kristall-Biom
+ItemCategory/Environment_DaveTheDiverBiome	Text		Dave the Diver	Dave the Diver	Dave the Diver
 ItemCategory/Environment_DesertBiome	Text		Desert biome	Biom pustynny	Wüsten-Biom
 ItemCategory/Environment_DirtBiome	Text		Dirt biome	Biom ziemi	Erd-Biom
 ItemCategory/Environment_ExcavationBiome	Text		Breaker biome	Biom łamacza	Brecher-Biom
@@ -3206,6 +3349,12 @@ Items/BaitOnAPole	Text		Bait Pillar	Przynęta słupowa	Ködersäule
 Items/BaitOnAPoleDesc	Text		Quite literally a crystal pillar with bait fixed to its top. Placing it in the waters of the Sunken Sea will make the true terror of the deep aware of your presence if close enough.	Dosłownie kryształowy słup z przynętą przymocowaną do jego szczytu. Umieszczenie go w wodach głębokiego morza sprawi, że prawdziwa groza głębin będzie świadoma twojej obecności, jeśli będziesz wystarczająco blisko.	Wortwörtlich eine Kristallsäule, an deren Spitze Köder befestigt sind. Wird sie im Wasser des Versunkenen Meeres platziert, macht sie den wahren Schrecken der Tiefe auf dich aufmerksam, wenn er in der Nähe ist.
 Items/BalloonSpore	Text		Balloon Spore	Balon zarodnika	Ballon-Spore
 Items/BalloonSporeDesc	Text		A fluffy giant spore. It's non-toxic but also not very useful.	Puszysty gigantyczny zarodnik. Jest nietoksyczny, ale też niezbyt użyteczny.	Eine fluffige riesige Spore. Sie ist ungiftig, aber auch nicht sonderlich nützlich.
+Items/BanchoBreastArmor	Text		Bancho's Robe	Szata Bancho	Banchos Robe
+Items/BanchoBreastArmorDesc	Text		"A part of the staff uniform at ""Bancho Sushi"". Great for cutting sushi."	"Część uniformu personelu restauracji ""Bancho Sushi"". Świetnie nadaje się do krojenia sushi."	Ein Teil der Uniform des „Bancho Sushi“-Personals. Toll, um Sushi zu schneiden.
+Items/BanchoHelm	Text		Bancho's Bandana	Bandana Bancho	Banchos Bandana
+Items/BanchoHelmDesc	Text		"A part of the staff uniform at ""Bancho Sushi"". Where did you find those round sunglasses?"	"Część uniformu personelu restauracji ""Bancho Sushi"". Gdzie znalazłeś te okrągłe okulary przeciwsłoneczne?"	Ein Teil der Uniform des „Bancho Sushi“-Personals. Wo hast du diese runde Sonnenbrille her?
+Items/BanchoPants	Text		Bancho's Pants	Spodnie Bancho	Banchos Hose
+Items/BanchoPantsDesc	Text		"A part of the staff uniform at ""Bancho Sushi"". Great for hectic runs between customers."	"Część uniformu personelu restauracji ""Bancho Sushi"". Świetnie nadają się do gorączkowych biegów między klientami."	Ein Teil der Uniform des „Bancho Sushi“-Personals. Mit ihr kann man sich hektisch an Gästen vorbeidrängeln.
 Items/BandanaHelm	Text		Bandana	Bandana	Bandana
 Items/BandanaHelmDesc	Text		A rag fit for a suspenseful ruffian.	Szmatka odpowiednia dla pełnego napięcia łobuza.	Ein Tuch, das zu einem geladenen Raufbold passt.
 Items/Banner	Text		Banner	Sztandar	Banner
@@ -3639,6 +3788,9 @@ Items/ClayWormTrophy	Text		Clay Burrower Figurine	Figurka glinianego kopacza	Leh
 Items/ClayWormTrophyDesc	Text		A lifelike representation of a Clay Burrower.	Realistyczne odwzorowanie glinianego kopacza.	Eine lebensechte Nachbildung eines Lehmgräbers.
 Items/ClotRing	Text		Clot Ring	Pierścień skrzepu	Gerinnsel-Ring
 Items/ClotRingDesc	Text		A blood-red ring that latches onto your finger.	Krwistoczerwony pierścień, który zatrzaskuje się na palcu.	Ein blutroter Ring, der sich an deinem Finger festsaugt.
+Items/CobraMerchant	Text		Cobra	Cobra	Cobra
+Items/CobraMerchantIdol	Text		Oxygen Bundle	Zestaw tlenowy	Sauerstoffbündel
+Items/CobraMerchantIdolDesc	Text		A handy collection of oxygen tanks. Place it in a habitable room and a shady dealer may move in.	Przydatny zestaw butli z tlenem. Umieść go w pomieszczeniu nadającym się do zamieszkania, a może się tam wprowadzić podejrzany handlarz.	Eine praktische Sammlung von Luftflaschen. Platziere sie in einem bewohnbaren Raum und ein zwielichtiger Händler könnte einziehen.
 Items/Cocoon	Text		Cocoon	Kokon	Kokon
 Items/CocoonTrophy	Text		Cocoon Figurine	Figurka kokonu	Kokon-Figur
 Items/CocoonTrophyDesc	Text		A lifelike representation of a cocoon.	Realistyczne odwzorowanie kokonu.	Eine lebensechte Nachbildung eines Kokons.
@@ -4358,7 +4510,7 @@ Items/GlassFloor	Text		Glass Floor	Szklana podłoga	Glasboden
 Items/GlassFloorDesc	Text		A see-through tile to provide a crystal-clear vision of the ground underneath.	Przezroczysta płytka zapewniająca krystalicznie czysty widok podłoża pod spodem.	Eine durchsichtige Fliese, die einen kristallklaren Blick auf den darunterliegenden Boden ermöglicht.
 Items/GlassSmelter	Text		Glass Smelter	Huta szkła	Glas-Schmelzofen
 Items/GlassSmelterDesc	Text		This handy furnace can turn any sand block into useful glass.	Ten poręczny piec może zamienić dowolny blok piasku w użyteczne szkło.	Dieser praktische Schmelzofen kann jede Art von Sandblock zu nützlichem Glas verarbeiten.
-Items/GlassStatuePrism	Text		"Glass Statue ""Octahedron"""	"Szklana rzeźba ""Ośmiościan"""	"""""""""""""""""""""""""""""""""""""Glas-Statue ""Oktaeder""""
+Items/GlassStatuePrism	Text		"Glass Statue ""Octahedron"""	"Szklana rzeźba ""Ośmiościan"""	"""""""""""""""""""""""""""""""""""""""Glas-Statue ""Oktaeder""""
 ""					
 ""					
 ""					
@@ -4367,6 +4519,7 @@ Items/GlassStatuePrism	Text		"Glass Statue ""Octahedron"""	"Szklana rzeźba ""O�
 ""					
 ""					
 ""					
+""
 ""
 ""
 ""
@@ -4495,6 +4648,8 @@ Items/GreenFireFlyDesc	Text		This flying bug always appears in swarms which appe
 Items/GreenKelp	Text		Green Kelp	Zielony wodorost	Grüner Seetang
 Items/GreenKelpDesc	Text		A green lump of marine plants.	Zielona kępa roślin morskich.	Ein grüner Klumpen Meerespflanzen.
 Items/GreenLargeDesertDestructible	Text		Large Oasis Flower Vessel	Duże naczynie kwiatowe oazy	Großes Oasisblüten-Gefäß
+Items/GreenTea	Text		Green Tea	Zielona herbata	Grüner Tee
+Items/GreenTeaDesc	Text		A soothing mix of warm water and sinensis leaves.	Kojąca mieszanka ciepłej wody i liści sinensis.	Eine beruhigende Mischung aus warmem Wasser und Zitrusblättern.
 Items/GreeneryPod	Text		Greenery Pod	Stacja ogrodnicza	Gewächs-Station
 Items/GreenhornPico	Text		Greenhorn Pico	Zielonorogi Pico	Grünhorn-Piko
 Items/GreenhornPicoDesc	Text		This little green creature is entirely translucent with no visible brain. It seems unbothered being held.	To małe zielone stworzenie jest całkowicie półprzezroczyste i nie ma widocznego mózgu. Wydaje się, że nie przeszkadza mu bycie trzymanym.	Dieses kleine grüne Wesen ist vollkommen durchsichtig und hat kein sichtbares Gehirn. Es scheint sich nicht daran zu stören, wenn man es hält.
@@ -4599,6 +4754,8 @@ Items/HandMortar	Text		Scrapzooka	Złomzooka	Hand-Granatenwerfer
 Items/HandMortarDesc	Text		A weapon of scrap. Because some problems are best blasted away.	Broń ze złomu. Niektóre problemy najlepiej po prostu wysadzić w powietrze.	Probleme, die sich nicht lösen lassen, können auch weggesprengt werden.
 Items/HardThorn	Text		Hard Thorn	Twardy cierń	Harter Stachel
 Items/HardThornDesc	Text		A sturdy wooden thorn that can quickly poke careless fingers.	Solidny drewniany kolec, który może szybko wbić się w nieostrożne palce.	Ein fester Holzstachel, der sehr schnell unvorsichtige Finger piksen kann.
+Items/HarpoonGun	Text		Harpoon Gun	Wyrzutnia harpunów	Harpunenwumme
+Items/HarpoonGunDesc	Text		A Harpoon Gun from Cobra. It's very old, but has been maintained well and looks fit for use.	Wyrzutnia harpunów od Cobry. Jest bardzo stara, ale została dobrze utrzymana i wygląda na gotową do użycia.	Eine Harpunenwumme von Cobra. Sie ist sehr alt, aber auch gepflegt, und sieht einsatzbereit aus.
 Items/HealingPotion	Text		Healing Potion	Mikstura leczenia	Heiltrank
 Items/HealingPotionDesc	Text		A healthy elixir that heals instantly. Also tastes good.	Skuteczny eliksir, który natychmiast leczy. Również dobrze smakuje.	Ein gesundes Elixier, das augenblicklich heilt. Schmeckt außerdem gut.
 Items/HeartBerry	Text		Heart Berry	Sercowa jagoda	Herzbeere
@@ -5410,7 +5567,7 @@ Items/OmorothTrophy	Text		Omoroth Figurine	Figurka Omorotha	Omoroth-Figur
 Items/OmorothTrophyDesc	Text		A lifelike representation of Omoroth, the Sea Titan.	Realistyczne odwzorowanie Omorotha Morskiego Tytana.	Eine lebensechte Nachbildung von Omoroth, dem Meerestitanen.
 Items/OpabiniaFossil	Text		Opabinia Fossil	Skamielina Opabinii	Opabinia-Fossil
 Items/OpabiniaFossilDesc	Text		The petrified body of an prehistoric sea critter. They were one of the first apex predators to appear in the ancient oceans of earth.	Skamieniałe ciało prehistorycznego stworzenia morskiego. Były one jednymi z pierwszych drapieżników, które pojawiły się w starożytnych oceanach ziemi.	Der versteinerte Körper einer prähistorischen Meereskreatur. Sie war einst einer der ersten Apex-Jäger der urzeitlichen Meere der Erde.
-Items/OracleCardAzeos	Text		"Oracle Card ""Radiance"""	"Karta wyroczni ""Blask"""	"""""""""""""""""""""""""""""""""""""Orakel-Karte ""Glanz""""
+Items/OracleCardAzeos	Text		"Oracle Card ""Radiance"""	"Karta wyroczni ""Blask"""	"""""""""""""""""""""""""""""""""""""""Orakel-Karte ""Glanz""""
 ""					
 ""					
 ""					
@@ -5419,6 +5576,7 @@ Items/OracleCardAzeos	Text		"Oracle Card ""Radiance"""	"Karta wyroczni ""Blask""
 ""					
 ""					
 ""					
+""
 ""
 ""
 ""
@@ -5440,7 +5598,7 @@ Items/OracleCardGem	Text		"Oracle Card ""Aura"""	"Karta wyroczni ""Aura"""	Orake
 Items/OracleCardGemDesc	Text		A ripped card with golden borders and an image of an ancient gemstone. Looks like it's part of a set.	Podarta karta ze złotymi ramkami i wizerunkiem starożytnego kamienia szlachetnego. Wygląda na część zestawu.	Eine gerissene Karte mit Goldrand und einem Bildnis eines Antiken Edelsteins. Scheint Teil eines Sets zu sein.
 Items/OracleCardLeader	Text		"Oracle Card ""Inspiration"""	"Karta Oracle ""Inspiracja"""	Orakel-Karte „Inspiration“
 Items/OracleCardLeaderDesc	Text		Half of a card with golden borders and an image of a golden mask. Looks like it's part of a set.	Połowa karty ze złotymi ramkami i wizerunkiem złotej maski. Wygląda na część zestawu.	Die Hälfte einer Karte mit Goldrand und einem Bildnis einer goldenen Maske. Scheint Teil eines Sets zu sein.
-Items/OracleCardOmoroth	Text		"Oracle Card ""Temperance"""	"Karta wyroczni ""Powściągliwość"""	"""""""""""""""""""""""""""""""""""""Orakel-Karte ""Mäßigkeit""""
+Items/OracleCardOmoroth	Text		"Oracle Card ""Temperance"""	"Karta wyroczni ""Powściągliwość"""	"""""""""""""""""""""""""""""""""""""""Orakel-Karte ""Mäßigkeit""""
 ""					
 ""					
 ""					
@@ -5449,6 +5607,7 @@ Items/OracleCardOmoroth	Text		"Oracle Card ""Temperance"""	"Karta wyroczni ""Pow
 ""					
 ""					
 ""					
+""
 ""
 ""
 ""
@@ -5460,7 +5619,7 @@ Items/OracleCardOmoroth	Text		"Oracle Card ""Temperance"""	"Karta wyroczni ""Pow
 ""
 "
 Items/OracleCardOmorothDesc	Text		A faded card with golden borders and an image of the sea titan. Looks like it's part of a set.	Wyblakła karta ze złotymi obwódkami i wizerunkiem morskiego tytana. Wygląda na część zestawu.	Eine verblassende Karte mit Goldrand und einem Bildnis des Meerestitans. Scheint Teil eines Sets zu sein.
-Items/OracleCardRaAkar	Text		"Oracle Card ""Endurance"""	"Karta wyroczni ""Wytrzymałość"""	"""""""""""""""""""""""""""""""""""""Orakel-Karte ""Standhaftigkeit""""
+Items/OracleCardRaAkar	Text		"Oracle Card ""Endurance"""	"Karta wyroczni ""Wytrzymałość"""	"""""""""""""""""""""""""""""""""""""""Orakel-Karte ""Standhaftigkeit""""
 ""					
 ""					
 ""					
@@ -5469,6 +5628,7 @@ Items/OracleCardRaAkar	Text		"Oracle Card ""Endurance"""	"Karta wyroczni ""Wytrz
 ""					
 ""					
 ""					
+""
 ""
 ""
 ""
@@ -5612,6 +5772,12 @@ Items/PetCatEgg	Text		Curious Egg	Ciekawskie jajko	Neugieriges Ei
 Items/PetCatEggCracked	Text		Cracked Curious Egg	Pęknięte ciekawskie jajko	Angeknackstes neugieriges Ei
 Items/PetCatEggCrackedDesc	Text	Try to find a word mix with dog/breeds + anything related to subterran, cave, den or similar when doing translations.	A mysterious, curly-tailed egg that is about to hatch.	Tajemnicze jajo z kręconym ogonem, które wkrótce się wykluje.	Ein geheimnisvolles Ei mit gekrümmtem Schweif, das kurz davor ist, auszuschlüpfen.
 Items/PetCatEggDesc	Text		A mysterious, curly-tailed egg that seems to react to your presence. Is there a way to hatch it?	Tajemnicze jajo z kręconym ogonem, które zdaje się reagować na twoją obecność. Czy istnieje sposób na jego wyklucie?	Ein geheimnisvolles Ei mit gekrümmtem Schweif, das auf deine Nähe zu reagieren scheint. Gibt es einen Weg, es auszubrüten?
+Items/PetDave	Text		Dave the Diver	Dave the Diver	Dave the Diver
+Items/PetDaveDesc	Text		A dependable scuba diver ready to dive into action. Cobra has hired him out to help you.	Niezawodny nurek, gotowy do akcji. Cobra zatrudnił go, by ci pomógł.	Ein verlässlicher Taucher, der bereit ist, in jede Action einzutauchen. Cobra hat ihn angeheuert, damit er dir hilft.
+Items/PetDaveEgg	Text		Rubbery Egg	Gumowe jajko	Gummiartiges Ei
+Items/PetDaveEggCracked	Text		Cracked Rubbery Egg	Pęknięte gumowe jajko	Angeknackstes gummiartiges Ei
+Items/PetDaveEggCrackedDesc	Text		A rotund, deep-blue egg that is about to hatch.	Okrągłe, ciemnoniebieskie jajko, które wkrótce się wykluje.	Ein rundliches, tiefblaues Ei, das kurz davor ist, auszuschlüpfen.
+Items/PetDaveEggDesc	Text		A rotund, deep-blue egg that seems to react to your presence. Is there a way to hatch it?	Okrągłe, ciemnoniebieskie jajko, które wydaje się reagować na twoją obecność. Czy istnieje sposób na jego wyklucie?	Ein rundliches, tiefblaues Ei, das auf deine Anwesenheit zu reagieren scheint. Gibt es eine Möglichkeit, es auszubrüten?
 Items/PetDog	Text		Subterrier	Podpies	Subterrier
 Items/PetDogDesc	Text		A loyal canine companion who helps in fights and keeps you company. A very good pal. 	Wierny czworonożny towarzysz, który pomaga w walkach i dotrzymuje ci towarzystwa. Naprawdę dobry kumpel.	Ein treuer Gefährte, der darauf aus ist, deine Feinde zu vernichten, endlos seine Pfoten zu lecken und von Grund auf ein guter Junge zu sein.
 Items/PetDogEgg	Text		Loyal Egg	Lojalne jajko	Treues Ei
@@ -5648,6 +5814,12 @@ Items/PetMeleeCatEgg	Text		Lazy Egg	Leniwe jajko	Faules Ei
 Items/PetMeleeCatEggCracked	Text		Cracked Lazy Egg	Pęknięte leniwe jajko	Angeknackstes faules Ei
 Items/PetMeleeCatEggCrackedDesc	Text		A mysterious, whiskered egg that is about to hatch.	Tajemnicze jajko z wąsami, które wkrótce się wykluje.	Ein geheimnisvolles Ei mit Schnurrhaaren, das kurz davor ist, auszuschlüpfen.
 Items/PetMeleeCatEggDesc	Text		A mysterious, whiskered egg that seems to react to your presence. Is there a way to hatch it?	Tajemnicze jajko z wąsami, które wydaje się reagować na twoją obecność. Czy istnieje sposób na jego wyklucie?	Ein geheimnisvolles Ei mit Schnurrhaaren, das auf deine Anwesenheit zu reagieren scheint. Gibt es eine Möglichkeit, es auszubrüten?
+Items/PetMomo	Text		Momo	Momo	Momo
+Items/PetMomoDesc	Text		This unassuming cat has plenty of energy to let out from relaxing on counters all day.	Ten niepozorny kot ma mnóstwo energii, którą musi wyładować po całym dniu relaksu na półkach.	Diese unscheinbare Katze entspannt sich jeden Tag so ausgiebig auf Theken, dass sie jede Menge Energie angestaut hat.
+Items/PetMomoEgg	Text		Lounging Egg	Wypoczęte jajko	Faulenzendes Ei
+Items/PetMomoEggCracked	Text		Cracked Lounging Egg	Pęknięte wypoczęte jajko	Angeknackstes faulenzendes Ei
+Items/PetMomoEggCrackedDesc	Text		A fluffy, black and white egg that is about to hatch.	Puszyste, czarno-białe jajko,  które wkrótce się wykluje.	Ein flauschiges, schwarz-weißes Ei, das kurz davor ist, auszuschlüpfen.
+Items/PetMomoEggDesc	Text		A fluffy, black and white egg that seems to react to your presence. Is there a way to hatch it?	Puszyste, czarno-białe jajko, które wydaje się reagować na twoją obecność. Czy istnieje sposób na jego wyklucie?	Ein flauschiges, schwarz-weißes Ei, das auf deine Anwesenheit zu reagieren scheint. Gibt es eine Möglichkeit, es auszubrüten?
 Items/PetMoth	Text		Pheromoth	Feroćma	Pheromotte
 Items/PetMothDesc	Text		A friendly companion from the moldy habitat. Their silky wings are not fit for battle but they will support you from a safe distance. 	Przyjazny towarzysz ze spleśniałej krainy. Jego jedwabiste skrzydła nie nadają się do walki, ale będzie cię wspierać z bezpiecznej odległości.	Ein freundlicher Begleiter aus dem schimmeligen Habitat. Seine seidigen Flügel sind nicht kampftauglich, aber er wird dich aus sicherer Entfernung unterstützen.
 Items/PetMothEgg	Text		Fuzzy Egg	Puchate jajo	Flauschiges Ei
@@ -5972,6 +6144,8 @@ Items/RitualDagger	Text		Ritual Dagger	Rytualny sztylet	Ritualdolch
 Items/RitualDaggerDesc	Text		This unusual dagger is made from a big gemstone shard. There are dark red spots on the handle.	Ten niezwykły sztylet wykonany jest z dużego odłamka kamienia szlachetnego. Na rękojeści znajdują się ciemnoczerwone plamy.	Dieser ungewöhnliche Dolch wurde aus der Scherbe eines Antiken Edelsteins gefertigt. Da sind dunkelrote Flecken auf dem Griff.
 Items/RitualGoblet	Text		Ritual Goblet	Rytualny kielich	Ritualkelch
 Items/RitualGobletDesc	Text		An ancient chalice made from stone and gems. Its insides are layered with dark red residue.	Starożytny kielich wykonany z kamienia i klejnotów. Jego wnętrze pokryte jest ciemnoczerwonym osadem.	Ein uralter Kelch aus Stein, besetzt mit Edelsteinen. Seine Innenseite ist klebrig mit dunkelroten Rückständen.
+Items/RoastedSharkHead	Text		Whole-Roasted Shark Head	Smażona głowa rekina	Im Stück gegrillter Haikopf
+Items/RoastedSharkHeadDesc	Text		The head of a white reef shark that's been deep-fried whole.	Głowa białego rekina rafowego, smażona w całości w głębokim tłuszczu.	Der Kopf eines Weißen Riffhais, der am Stück frittiert wurde.
 Items/RobotArm	Text		Robot Arm	Ramię robota	Roboter-Arm
 Items/RobotArmDebris	Text		Mechanical Debris	Odpady mechaniczne	Mechanische Trümmer
 Items/RobotArmDebrisDesc	Text		Strewn chunks of bars, plates and industrial parts.	Rozrzucone kawałki prętów, płyt i części przemysłowych.	Verstreute Stücke aus Stäben, Platten und industriellen Teilen.
@@ -6218,7 +6392,7 @@ Items/SignBrute	Text		Brute Sign	Znak brutala	Schläger-Schild
 Items/SignBruteDesc	Text		"Someone put all their artistic efforts into painting this sign and left it as a warning.		
 Caveling Brutes or worse ahead. "	"Ktoś włożył cały swój artystyczny wysiłek w namalowanie				
 tego znaku i zostawił go jako ostrzeżenie.					
-Przed jaskiniowymi brutalami lub czymś gorszym."	"""""""""""""""""""""""""""""""""""""Jemand hat all sein künstlerisches Talent in die Gestaltung dieses Schildes gesteckt und es als Warnung hinterlassen.				
+Przed jaskiniowymi brutalami lub czymś gorszym."	"""""""""""""""""""""""""""""""""""""""Jemand hat all sein künstlerisches Talent in die Gestaltung dieses Schildes gesteckt und es als Warnung hinterlassen.				
 Grottling-Schläger oder Schlimmeres voraus.""					
 ""					
 ""					
@@ -6228,6 +6402,7 @@ Grottling-Schläger oder Schlimmeres voraus.""
 ""					
 ""					
 ""					
+""
 ""
 ""
 ""
@@ -6321,7 +6496,7 @@ Items/SmallCrystalGrass	Text		Crystal Grass	Kryształowa trawa	Kristallgras
 Items/SmallCrystalGrassDesc	Text		A strange growth that consists of broad, transparent leaves.	Dziwna roślinka składająca się z szerokich, przezroczystych liści.	Ein merkwürdiges Gewächs, das aus breiten, transparenten Blättern besteht.
 Items/SmallFeatherTree	Text		Small Purple Feather Tree	Małe fioletowe drzewo piórowe	Kleiner Purpurfeder-Baum
 Items/SmallFeatherTreeCyan	Text		Small Cyan Feather Tree	Małe cyjanowe drzewo piórkowe	Kleiner Türkisfeder-Baum
-Items/SmallFeatherTreeCyanDesc	Text		Not a tree at all, but an invertebrate feeding on floating particles with its arms. It hasn't fully matured yet.	Nie jest to w ogóle drzewo, ale bezkręgowiec żywiący się pływającymi cząsteczkami za pomocą ramion. Nie jest jeszcze w pełni dojrzałe.	"""""""""""""""""""""""""""""""""""Das ist gar kein Baum, sondern ein großes wirbelloses Tier, das sich mit seinen Armen von Schwebeteilchen ernährt. Noch nicht voll ausgewachsen.
+Items/SmallFeatherTreeCyanDesc	Text		Not a tree at all, but an invertebrate feeding on floating particles with its arms. It hasn't fully matured yet.	Nie jest to w ogóle drzewo, ale bezkręgowiec żywiący się pływającymi cząsteczkami za pomocą ramion. Nie jest jeszcze w pełni dojrzałe.	"""""""""""""""""""""""""""""""""""""Das ist gar kein Baum, sondern ein großes wirbelloses Tier, das sich mit seinen Armen von Schwebeteilchen ernährt. Noch nicht voll ausgewachsen.
 ""					
 ""					
 ""					
@@ -6330,6 +6505,7 @@ Items/SmallFeatherTreeCyanDesc	Text		Not a tree at all, but an invertebrate feed
 ""					
 ""					
 ""					
+""
 ""
 ""
 ""
@@ -6340,7 +6516,7 @@ Items/SmallFeatherTreeCyanDesc	Text		Not a tree at all, but an invertebrate feed
 ""
 ""
 "
-Items/SmallFeatherTreeDesc	Text		Not a tree at all, but an invertebrate feeding on floating particles with its arms. It hasn't fully matured yet.	Nie jest to w ogóle drzewo, ale bezkręgowiec żywiący się pływającymi cząsteczkami za pomocą ramion. Nie jest jeszcze w pełni dojrzałe.	"""""""""""""""""""""""""""""""""""Das ist gar kein Baum, sondern ein großes wirbelloses Tier, das sich mit seinen Armen von Schwebeteilchen ernährt. Noch nicht voll ausgewachsen.
+Items/SmallFeatherTreeDesc	Text		Not a tree at all, but an invertebrate feeding on floating particles with its arms. It hasn't fully matured yet.	Nie jest to w ogóle drzewo, ale bezkręgowiec żywiący się pływającymi cząsteczkami za pomocą ramion. Nie jest jeszcze w pełni dojrzałe.	"""""""""""""""""""""""""""""""""""""Das ist gar kein Baum, sondern ein großes wirbelloses Tier, das sich mit seinen Armen von Schwebeteilchen ernährt. Noch nicht voll ausgewachsen.
 ""					
 ""					
 ""					
@@ -6349,6 +6525,7 @@ Items/SmallFeatherTreeDesc	Text		Not a tree at all, but an invertebrate feeding 
 ""					
 ""					
 ""					
+""
 ""
 ""
 ""
@@ -6536,6 +6713,16 @@ Items/SurfaceCoral3Large	Text		Large Dish Coral	Duży koral talerzowy	Große Tel
 Items/SurfaceCoral3LargeDesc	Text		A large coral that develops a wide brim above the water surface, providing a safe island for small organisms.	Duży koralowiec, który rozwija szeroką obręcz nad powierzchnią wody, zapewniając bezpieczną wyspę dla małych organizmów.	Eine große Koralle, die einen weiten Schirm über der Wasseroberfläche ausbildet und so eine Insel der Sicherheit für kleine Organismen bietet.
 Items/SurfaceCoral3Small	Text		Dish Coral	Koral talerzowy	Teller-Koralle
 Items/SurfaceCoral3SmallDesc	Text		A small coral that develops a wide brim above the water surface, providing a safe island for small organisms.	Mały koralowiec, który rozwija szeroką obręcz nad powierzchnią wody, zapewniając bezpieczną wyspę dla małych organizmów.	Eine kleine Koralle, die einen weiten Schirm über der Wasseroberfläche ausbildet und so eine Insel der Sicherheit für kleine Organismen bietet.
+Items/SushiBarLamp	Text		Bar Lamp	Lampa barowa	Barlampe
+Items/SushiBarLampDesc	Text		A wooden lightsource to lighten up a late evening.	Drewniane źródło światła, które rozjaśnia późny wieczór.	Eine hölzerne Lichtquelle, um einen späten Abend zu erhellen.
+Items/SushiBarPainting	Text		Boat Picture	Zdjęcie łodzi	Bootsbild
+Items/SushiBarPaintingDesc	Text		"A framed photograph of a diving boat labeled ""Nodens 68""."	"Oprawiona w ramkę fotografia łodzi nurkowej z napisem ""Nodens 68""."	Ein eingerahmtes Foto von einem Boot namens „Nodens 68“.
+Items/SushiBarSign	Text		Sushi Sign	Znak sushi	Sushi-Schild
+Items/SushiBarSignDesc	Text		A lit sign advertising seafood.	Podświetlany neon reklamujący owoce morza.	Ein beleuchtetes Schild mit Werbung für Meeresfrüchte.
+Items/SushiBarStool	Text		Bar Stool	Stołek barowy	Barhocker
+Items/SushiBarStoolDesc	Text		A soft leather seat on a metal frame. Practical and comfortable.	Miękkie skórzane siedzisko na metalowej ramie. Praktyczny i wygodny.	Ein weicher Sitz aus Leder auf einem Metallrahmen. Praktisch und bequem.
+Items/SushiBarTable	Text		Bar Table	Stół barowy	Bartisch
+Items/SushiBarTableDesc	Text		A polished wooden table for food and drinks. It smells vaguely of tea and sushi.	Wypolerowany drewniany stół do serwowania posiłków i napojów. Pachnie delikatnie herbatą i sushi.	Ein polierter Holztisch für Essen und Getränke. Er riecht leicht nach Tee und Sushi.
 Items/SuspendedButterfly	Text		Suspended Butterfly	Zawieszony motyl	Erstarrter Schmetterling
 Items/SuspendedButterflyDesc	Text		A fragile butterfly that has been completely corrupted by crystals.	Kruchy motyl, który został całkowicie zniekształcony przez kryształy.	Ein zerbrechlicher Schmetterling, dessen Körper komplett von Kristallen durchzogen ist.
 Items/SwampMageBreastArmor	Text		Lily Pad Tunic	Tunika lilii wodnej	Seerosen-Tunika
@@ -6621,7 +6808,7 @@ Items/TerrariumBeach	Text		Beach Terrarium	Plażowe terrarium	Strand-Terrarium
 Items/TerrariumBeachDesc	Text		A humid enclosure with sandy terrain.	Wilgotne środowisko z piaszczystym podłożem.	Ein Feuchtgehege mit sandigem Boden.
 Items/TerrariumCrystal	Text		Crystal Terrarium	Kryształowe terrarium	Kristallterrarium
 Items/TerrariumCrystalDesc	Text		A cool enclosure full of glistening crystals.	Chłodne środowisko pełne błyszczących kryształów.	Ein kühles Gehege voller glitzernder Kristalle.
-Items/TerrariumDesc	Text		A simple enclosure for all kinds of crawling and fluttering critters.	Proste środowisko dla wszelkiego rodzaju pełzających i fruwających stworzeń.	"""""""""""""""""""""""""""""""""Ein schlichtes Gehege für allerlei kriechendes und geflügeltes Getier.
+Items/TerrariumDesc	Text		A simple enclosure for all kinds of crawling and fluttering critters.	Proste środowisko dla wszelkiego rodzaju pełzających i fruwających stworzeń.	"""""""""""""""""""""""""""""""""""Ein schlichtes Gehege für allerlei kriechendes und geflügeltes Getier.
 ""					
 ""					
 ""					
@@ -6629,6 +6816,7 @@ Items/TerrariumDesc	Text		A simple enclosure for all kinds of crawling and flutt
 ""					
 ""					
 ""					
+""
 ""
 ""
 ""
@@ -7130,6 +7318,7 @@ Menu/CharacterStuck	Text	Declares that the world is created with the old world g
 Menu/CharacterType	Text		Character type	Typ postaci	Charakter-Typ
 Menu/ClassicWorldFormat	Text		{0} - Classic world	{0} - Klasyczny świat	{0} - Klassische Welt
 Menu/ColorOutput	Text		Color output 	Kolor wyjściowy	Farbausgabe
+Menu/ConfirmLoadMissingMods	Text		This world contains saved data from missing or unidentified mods.{0} Loading this world will permanently discard any unavailable mod data. This cannot be undone. Continue anyway?	Ten świat zawiera zapisane dane z brakujących lub niezidentyfikowanych modów.{0} Załadowanie tego świata spowoduje trwałe usunięcie wszelkich niedostępnych danych modów. Tej czynności nie można cofnąć. Czy mimo to chcesz kontynuować?	Diese Welt enthält gespeicherte Daten fehlender oder nicht identifizierter Mods: {0}. Das Laden dieser Welt wird alle unverfügbaren Mod-Daten permanent entfernen. Dies kann nicht rückgängig gemacht werden. Trotzdem fortfahren?
 Menu/ConfirmStartWithoutNewContent	Text		There is new content available in this world's content tab. Do you want to continue without the new content?	Dostępna jest nowa zawartość w zakładce zawartości tego świata. Czy chcesz kontynuować bez nowej zawartości?	In der Inhalt-Registerkarte dieser Welt sind neue Inhalte verfügbar. Möchtest du ohne die neuen Inhalte fortfahren?
 Menu/ConnectText	Text		Connect	Połącz	Verbinden
 Menu/ConnectedPlayers	Text		Connected players:	Połączeni gracze:	Verbundene Spieler:
@@ -7230,7 +7419,11 @@ Menu/ModListHeader	Text		Active mods by load order	Aktywne mody według kolejno�
 Menu/ModMenuButtonModsLoaded	Text		Mods ({0} loaded)	Modyfikacje ({0} załadowane)	Mods ({0} geladen)
 Menu/ModMenuButtonModsLoadedPendingChanges	Text		Mods ({0} loaded)*	Modyfikacje ({0} załadowane)*	Mods ({0} geladen)*
 Menu/ModMenuButtonModsLoadedPendingChangesWithFailed	Text		Mods ({0} loaded, {1} failed)*	Modyfikacje ({0} załadowane, {1} nieudane)*	Mods ({0} geladen, {1} fehlgeschlagen)*
+Menu/ModMenuButtonModsLoadedPendingChangesWithFailedAndUnloaded	Text		Mods ({0} loaded, {1} failed, {2} unloaded)*	Modyfikacje ({0} załadowane, {1} nieudane, {2} wyłączone)*	Mods ({0} geladen, {1} fehlgeschlagen, {2} deaktiviert)*
+Menu/ModMenuButtonModsLoadedPendingChangesWithUnloaded	Text		Mods ({0} loaded, {1} unloaded)*	Modyfikacje ({0} załadowane, {1} wyłączone)*	Mods ({0} geladen, {1} deaktiviert)*
 Menu/ModMenuButtonModsLoadedWithFailed	Text		Mods ({0} loaded, {1} failed)	Modyfikacje ({0} załadowane, {1} nieudane)	Mods ({0} geladen, {1} fehlgeschlagen)
+Menu/ModMenuButtonModsLoadedWithFailedAndUnloaded	Text		Mods ({0} loaded, {1} failed, {2} unloaded)	Modyfikacje ({0} załadowane, {1} nieudane, {2} wyłączone)	Mods ({0} geladen, {1} fehlgeschlagen, {2} deaktiviert)
+Menu/ModMenuButtonModsLoadedWithUnloaded	Text		Mods ({0} loaded, {1} unloaded)	Modyfikacje ({0} załadowane, {1} wyłączone)	Mods ({0} geladen, {1} deaktiviert)
 Menu/ModMenuPopUp	Text		Mods are developed by members of the community. They open new gameplay possibilities, but might also introduce unforeseen issues. Enjoy mods at your own discretion! 	Modyfikacje są tworzone przez członków społeczności. Otwierają one nowe możliwości rozgrywki, ale mogą też wprowadzać nieoczekiwane problemy. Korzystaj z modyfikacji według własnego uznania!	Danke fürs Vorbeischauen in der MODS-Sektion! Bitte denke daran, dass wir an unserem Mod-Support noch arbeiten. Da der Support noch nicht lange existiert, kann es sein, dass nur wenige Mods verfügbar sind. Außerdem kann die Verwendung von Mods zu unvorhergesehenen Problemen im Spiel führen. Installiere Mods auf eigene Gefahr und viel Spaß mit all den neuen Möglichkeiten!
 Menu/ModMissingClientDialogue	Text		Required mod {0} is missing. Do you want to install it (needs restart)?	Brakuje wymaganej modyfikacji {0}. Czy chcesz go zainstalować (wymaga restartu)?	Benötigte Mod {0} fehlt. Möchtest du die Mod installieren? (Neustart erforderlich)
 Menu/ModMissingServerDialogue	Text		Required mod {0} is missing from server. Do you want to disable it (needs restart)?	Na serwerze brakuje wymaganej modyfikacji {0}. Czy chcesz go wyłączyć (wymaga restartu)?	Benötigte Mod {0} fehlt auf dem Server. Möchtest du die Mod deaktivieren? (Neustart erforderlich)
@@ -7259,7 +7452,7 @@ Mods with Elevated Access:
 {0} "	"Uwaga: Modyfikacje o podwyższonym dostępie mają zwiększony dostęp do zasobów poza grą, takich jak pliki użytkownika i internet. Aby uzyskać najlepsze doświadczenie, instaluj je tylko z renomowanych źródeł.				
 					
 Mody z podwyższonym dostępem:					
-{0}"	"""""""""""""""""""""""""""""""""""""Vorsicht: Mods mit „erweitertem Zugriff“ haben erweiterten Zugriff auf Ressourcen außerhalb des Spiels wie Benutzerdateien und Internet. Für ein optimales Spielerlebnis solltest du nur Mods aus seriösen Quellen installieren.				
+{0}"	"""""""""""""""""""""""""""""""""""""""Vorsicht: Mods mit „erweitertem Zugriff“ haben erweiterten Zugriff auf Ressourcen außerhalb des Spiels wie Benutzerdateien und Internet. Für ein optimales Spielerlebnis solltest du nur Mods aus seriösen Quellen installieren.				
 					
 Mods mit erweitertem Zugriff:					
 {0}""					
@@ -7280,9 +7473,18 @@ Mods mit erweitertem Zugriff:
 ""
 ""
 ""
+""
 "
+Menu/ModsFailedToLoadWarning	Text		"The following mods could not be loaded:
+
+{0}"	"Nie udało się załadować następujących modów:
+
+{0}"	"Die folgenden Mods konnten nicht geladen werden:
+
+{0}"
 Menu/ModsLoaded	Text		{0} Mods Loaded	{0} Modyfikacje załadowane	{0} Mods geladen
 Menu/MoreInfo	Text	Button/prompt to create a new world	More info	Więcej informacji	Mehr Info
+Menu/MoreModsFailedToLoad	Text		{0} more mods could not be loaded. See Player.log for details.	Nie udało się załadować {0} kolejnych modów. Szczegółowe informacje znajdziesz w pliku Player.log.	{0} weitere Mods konnten nicht geladen werden. In player.log findest du die Details.
 Menu/NewContentAvailableTooltip	Text		You can add new content to this world!	Możesz dodać nową zawartość do tego świata!	Du kannst dieser Welt neue Inhalte hinzufügen!
 Menu/NewWorld	Text		New world	Nowy świat	Neue Welt
 Menu/NoAdminsOnline	Text		There are no admins online.	Nie ma żadnych administratorów online.	Es sind keine Admins online.
@@ -7536,7 +7738,8 @@ PetTalents/ManaRegenerationBuff	Text		Mana Bowl	Miska many	Manaschale
 PetTalents/MeleeAttackSpeedBuff	Text		Divebombing	Bombardowanie	Sturzflug
 PetTalents/MeleeAttackSpeedMelee	Text		Leap Attack	Atak z wyskoku	Sprungangriff
 PetTalents/MeleeDamageBuff	Text		Plume Power	Moc pióropusza	Feder-Klinge
-PetTalents/MeleeDamageMelee	Text		Puffing Up	Puffing Up	Aufplustern
+PetTalents/MeleeDamageMelee	Text		Puffing Up	Nadymanie się	Aufplustern
+PetTalents/MeleeDamageRange	Text		Puffing Up	Nadymanie się	Aufplustern
 PetTalents/MinionAttackSpeedBuff	Text		Provoked Swarm	Sprowokowany rój	Provozierter Schwarm
 PetTalents/MinionBossDamageBuff	Text		Drone Dominance	Dominacja dronów	Dominierende Drohnen
 PetTalents/MinionCountBuff	Text		Eusociality	Eusocjalność	Eusozialität
@@ -8111,7 +8314,7 @@ done	Text		Done	Zrobione	Fertig
 dontShowAgain	Text		Don't show again	Nie pokazuj ponownie	Nicht wieder anzeigen
 down	Text		Move down	Ruch w dół	Nach unten
 dresser	Text		Dresser	Komoda	Kommode
-dropToWorld	Text		Drop item: 	Upuść przedmiot:	"""""""""""""""""""""""""""""""""""""Gegenstand ablegen:""
+dropToWorld	Text		Drop item: 	Upuść przedmiot:	"""""""""""""""""""""""""""""""""""""""Gegenstand ablegen:""
 ""					
 ""					
 ""					
@@ -8119,6 +8322,7 @@ dropToWorld	Text		Drop item: 	Upuść przedmiot:	"""""""""""""""""""""""""""""""
 ""					
 ""					
 ""					
+""
 ""
 ""
 ""
@@ -8164,6 +8368,11 @@ explosives	Text		Explosions 	Eksplozje	Sprengstoff
 eyeColor	Text	Option to choose color of eyes	Eye color	Kolor oczu	Augenfarbe
 filtering	Text		Filtering	Filtrowanie	Filtert
 fishing	Text		Fishing	Łowienie	Fischfang
+fix131bed	Text		Fixed an issue that could leave the player stuck when pushed into a bed by a ranged weapon's recoil or a dagger's lunge attack.	Naprawiono błąd, który mógł powodować, że gracz utknął, gdy został zepchnięty na łóżko przez odrzut broni dystansowej lub atak sztyletem z wyskoku.	
+fix131destructibleVariation	Text		Removed a duplicate Large Ancient Crate variant from the Forgotten Ruins biome category in the Creative UI.	Usunięto zduplikowany wariant Dużej starożytnej skrzyni z kategorii biomu Zapomniane ruiny w interfejsie trybu kreatywnego.	
+fix131scepter	Text		All scepters with a secondary use now use the same windup animation.	Wszystkie berła posiadające dodatkową funkcję mają teraz tę samą animację przygotowania do ataku.	
+fix131stool	Text		Enemies can now destroy stools that they couldn't damage before.	Wrogowie mogą teraz niszczyć stołki, których wcześniej nie byli w stanie uszkodzić.	
+fix131wormAggro	Text		Pets and minions can now attack worms in Creative mode.	Zwierzęta domowe i sługi mogą teraz atakować robaki w trybie kreatywnym.	
 food	Text		Food	Głód	Essen
 foodFormat	Text	"{0} = food adjective,			
 {1} = food noun,					
@@ -8186,7 +8395,7 @@ godModeOptionDesc	Text		"God mode features:
 - Gracz może niszczyć obiekty jednym uderzeniem					
 - Przedmioty nie wypadają ze zniszczonych obiektów					
 - Gracz może szybciej umieszczać obiekty					
-- Obiekty nie są zużywane podczas używania"	"""""""""""""""""""""""""""""""""""""Funktionen im Gott-Modus:				
+- Obiekty nie są zużywane podczas używania"	"""""""""""""""""""""""""""""""""""""""Funktionen im Gott-Modus:				
 - Spieler kann sich durch Objekte hindurch bewegen					
 - Spieler kann Objekte mit einem Schlag zerstören					
 - Gegenstände droppen nicht von zerstörten Objekten					
@@ -8200,6 +8409,7 @@ godModeOptionDesc	Text		"God mode features:
 ""					
 ""					
 ""					
+""
 ""
 ""
 ""
@@ -8323,7 +8533,7 @@ petLeveledUp	Text	"{0} will be replaced with the level number
 petSlot	Text		Pet slot	Slot na zwierzaka	Haustier-Slot
 petStatsTitle	Text		Pet stats:	Statystyki zwierzaka:	Haustier-Werte:
 physicalWeaponDamage	Text		{0}-{1} physical damage	{0}-{1} obrażeń fizycznych	{0}-{1} physischer Schaden
-pickUpHalf	Text		Pick up half:	Podnieś pół:	"""""""""""""""""""""""""""""""""""""Hälfte aufheben:
+pickUpHalf	Text		Pick up half:	Podnieś pół:	"""""""""""""""""""""""""""""""""""""""Hälfte aufheben:
 {0}""					
 ""					
 ""					
@@ -8333,6 +8543,7 @@ pickUpHalf	Text		Pick up half:	Podnieś pół:	"""""""""""""""""""""""""""""""""
 ""					
 ""					
 ""					
+""
 ""
 ""
 ""
@@ -8343,7 +8554,7 @@ pickUpHalf	Text		Pick up half:	Podnieś pół:	"""""""""""""""""""""""""""""""""
 ""
 ""
 "
-pickUpOne	Text	{0} will be replaced with the input player needs to use to perform the action, note that the breakline is intended and should be used in the localizations too	Pick up one:	Podnieś jeden:	"""""""""""""""""""""""""""""""""""""Einen aufheben:
+pickUpOne	Text	{0} will be replaced with the input player needs to use to perform the action, note that the breakline is intended and should be used in the localizations too	Pick up one:	Podnieś jeden:	"""""""""""""""""""""""""""""""""""""""Einen aufheben:
 {0}""					
 ""					
 ""					
@@ -8353,6 +8564,7 @@ pickUpOne	Text	{0} will be replaced with the input player needs to use to perfor
 ""					
 ""					
 ""					
+""
 ""
 ""
 ""
@@ -8375,7 +8587,7 @@ pressAnyButtonPS4	Text		Press any button	Naciśnij dowolny przycisk	Drücke eine
 pressAnyButtonXbox	Text		Press any button	Naciśnij dowolny przycisk	Drücke eine Taste
 price	Text		Price: {0}	Cena: {0}	Preis: {0}
 primary	Text	Shown as category for red, yellow, blue and green painting colors	Primary	Podstawowy	Primär
-quickMove	Text		Quick stash:	Szybki skład:	"""""""""""""""""""""""""""""""""""""Schnell-Ablage:
+quickMove	Text		Quick stash:	Szybki skład:	"""""""""""""""""""""""""""""""""""""""Schnell-Ablage:
 {0}""					
 ""					
 ""					
@@ -8385,6 +8597,7 @@ quickMove	Text		Quick stash:	Szybki skład:	""""""""""""""""""""""""""""""""""""
 ""					
 ""					
 ""					
+""
 ""
 ""
 ""
